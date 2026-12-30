@@ -1,74 +1,76 @@
-"use client";
-
-import { useState } from "react";
+import Image from "next/image";
 import { ChevronDown, Clock, Mountain } from "lucide-react";
 import type { ItineraryDay } from "@/lib/trips";
 
-const INITIAL_DAYS = 3;
-
-/** Vertical day-by-day timeline. Shows the first few days; "Expand all" reveals the rest. */
+/** Day-by-day timeline. Every day starts open and can be folded away (native <details>, no JavaScript needed). */
 export default function Itinerary({ days }: { days: ItineraryDay[] }) {
-  const [expanded, setExpanded] = useState(false);
-  const hidden = days.length - INITIAL_DAYS;
-  // All days stay in the HTML (good for search engines); later ones are hidden until expanded
-  const lastShown = expanded ? days.length - 1 : Math.min(INITIAL_DAYS, days.length) - 1;
-
   return (
-    <div>
-      <ol className="relative" id="itinerary-days">
-        {days.map((day, i) => (
-          // Index key: source data can repeat day numbers
-          // (`hidden` class, not attribute: the `flex` utility would override the attribute)
-          <li key={i} className={`relative gap-5 ${i > lastShown ? "hidden" : "flex"} ${i === lastShown ? "" : "pb-8"}`}>
-            {/* Dotted connector to the next day */}
-            {i < lastShown && (
-              <span
-                className="absolute bottom-0 left-5 top-10 -translate-x-1/2 border-l-2 border-dotted border-glacier-300"
+    <ol>
+      {days.map((day, i) => (
+        // Index key: source data can repeat day numbers
+        <li key={i} className="relative pb-8 pl-9 last:pb-0 sm:pl-12">
+          {/* Line to the next day */}
+          {i < days.length - 1 && (
+            <span className="absolute -bottom-2 left-[9px] top-2 w-px bg-glacier-300" aria-hidden="true" />
+          )}
+          <span
+            className="absolute left-0 top-1.5 h-[19px] w-[19px] rounded-full border-[5px] border-saffron bg-white ring-4 ring-snow"
+            aria-hidden="true"
+          />
+
+          <details open className="group border-b border-line pb-8">
+            <summary className="flex cursor-pointer list-none items-start justify-between gap-4 rounded [&::-webkit-details-marker]:hidden">
+              <div>
+                <span className="inline-block rounded-full border border-line bg-white px-3 py-1 text-xs font-semibold text-navy">
+                  Day {day.day}
+                </span>
+                <h3 className="mt-3 text-xl font-semibold leading-snug text-navy">{day.title}</h3>
+              </div>
+              <ChevronDown
+                className="mt-1 h-5 w-5 shrink-0 text-navy transition-transform group-open:rotate-180"
                 aria-hidden="true"
               />
-            )}
-            <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-saffron text-sm font-bold text-navy shadow-md shadow-saffron/25">
-              <span className="sr-only">Day </span>
-              {day.day}
-            </span>
-            <div className="min-w-0 pt-1.5">
-              <h3 className="text-lg font-semibold leading-snug text-navy">{day.title}</h3>
-              {(day.altitude || day.duration) && (
-                <ul className="mt-2 flex flex-wrap gap-2">
-                  {day.altitude && (
-                    <li className="inline-flex items-center gap-1.5 rounded-full bg-glacier px-3 py-1 text-xs font-medium text-navy">
-                      <Mountain className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span className="sr-only">Altitude: </span>
-                      {day.altitude}
-                    </li>
-                  )}
-                  {day.duration && (
-                    <li className="inline-flex items-center gap-1.5 rounded-full bg-glacier px-3 py-1 text-xs font-medium text-navy">
-                      <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span className="sr-only">Duration: </span>
-                      {day.duration}
-                    </li>
-                  )}
-                </ul>
-              )}
-              <p className="mt-3 leading-relaxed text-slate">{day.description}</p>
-            </div>
-          </li>
-        ))}
-      </ol>
+            </summary>
 
-      {hidden > 0 && (
-        <button
-          type="button"
-          onClick={() => setExpanded((e) => !e)}
-          aria-expanded={expanded}
-          aria-controls="itinerary-days"
-          className="link-arrow mt-6"
-        >
-          {expanded ? "Show less" : `Expand all (${hidden} more ${hidden === 1 ? "day" : "days"})`}
-          <ChevronDown className={`h-4 w-4 transition-transform ${expanded ? "rotate-180" : ""}`} aria-hidden="true" />
-        </button>
-      )}
-    </div>
+            <p className="mt-2 leading-relaxed text-slate">{day.description}</p>
+
+            {(day.altitude || day.duration) && (
+              <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium text-navy">
+                {day.altitude && (
+                  <li className="flex items-center gap-1.5">
+                    <Mountain className="h-4 w-4 text-saffron-text" aria-hidden="true" />
+                    <span className="sr-only">Altitude: </span>
+                    {day.altitude}
+                  </li>
+                )}
+                {day.duration && (
+                  <li className="flex items-center gap-1.5">
+                    <Clock className="h-4 w-4 text-saffron-text" aria-hidden="true" />
+                    <span className="sr-only">Duration: </span>
+                    {day.duration}
+                  </li>
+                )}
+              </ul>
+            )}
+
+            {day.photos.length > 0 && (
+              <ul className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-3">
+                {day.photos.map((photo) => (
+                  <li key={photo.src} className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      fill
+                      sizes="(min-width: 1024px) 30vw, 65vw"
+                      className="object-cover"
+                    />
+                  </li>
+                ))}
+              </ul>
+            )}
+          </details>
+        </li>
+      ))}
+    </ol>
   );
 }

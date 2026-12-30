@@ -5,24 +5,29 @@ import FeaturedTrek from "@/components/FeaturedTrek";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import JourneyStory from "@/components/JourneyStory";
-import Navbar from "@/components/Navbar";
+import SiteNavbar from "@/components/SiteNavbar";
 // Blog section hidden for now; uncomment here and in the JSX below to restore it
 // import Stories from "@/components/Stories";
 import TreksShowcase from "@/components/TreksShowcase";
 import TripadvisorReviews from "@/components/TripadvisorReviews";
+import { getSiteData } from "@/lib/content";
 import { featuredTrek, homepageShowcase } from "@/lib/showcase";
 
-export default function HomePage() {
+export default async function HomePage() {
+  const { homepage } = await getSiteData();
+
   return (
     <>
       {/* Navbar is absolutely positioned over the hero */}
-      <Navbar />
+      <SiteNavbar />
       <main>
         <Hero />
         <Destinations />
         <JourneyStory />
-        <TreksShowcase id="treks" eyebrow="Featured Treks" items={homepageShowcase} />
-        <FeaturedTrek {...featuredTrek("everest-base-camp-trek")} />
+        {homepage.featured.regions.length > 0 && (
+          <TreksShowcase id="treks" eyebrow={homepage.featured.eyebrow} items={homepageShowcase(homepage.featured.regions)} />
+        )}
+        {homepage.featuredTrip && <FeaturedTrek {...featuredTrek(homepage.featuredTrip)} />}
         {/* Blog section hidden for now */}
         {/* <Stories /> */}
         <TripadvisorReviews />

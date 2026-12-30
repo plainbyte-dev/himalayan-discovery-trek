@@ -1,0 +1,310 @@
+{
+  "name": "Manaslu Tsum Valley Trek",
+  "status": "published",
+  "region": "manaslu",
+  "sortOrder": 140,
+  "durationDays": 19,
+  "difficulty": "Moderate",
+  "offerPrice": 1650,
+  "regularPrice": 1850,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 1850
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 1650
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 1635
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 1620
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 1605
+    }
+  ],
+  "maxAltitudeMeters": 5160,
+  "maxAltitudeFeet": 16929,
+  "maxAltitudeLocation": "Larkya La Pass",
+  "groupSize": "1-16",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star/deluxe hotel in Kathmandu; teahouses on trek",
+  "meals": "Breakfast in Kathmandu; all meals on trek; dinner at cultural restaurant",
+  "transport": "Private vehicle",
+  "connectivity": "Wi-Fi at many teahouses; SIM coverage inconsistent in remote areas.",
+  "overview": "Manaslu circuit with a side trip into the remote, Tibetan-influenced Tsum Valley (Rachen & Mu Gompa).",
+  "highlights": [
+    "Views of Manaslu (8,163 m)",
+    "Tibetan culture of the Tsum Valley",
+    "Mu Gompa and Rachen Gompa",
+    "Crossing Larkya La Pass",
+    "Natural hot springs",
+    "Less-travelled route"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Kathmandu",
+      "altitude": "1,400 m",
+      "altitudeMeters": 1400,
+      "description": "Airport pickup to Thamel hotel; welcome dinner with trek team.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Drive to Machha Khola",
+      "altitude": "890 m",
+      "altitudeMeters": 890,
+      "duration": "~8 hrs",
+      "description": "Scenic drive along the Budhi Gandaki to Machha Khola.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Trek to Jagat",
+      "altitude": "1,340 m",
+      "altitudeMeters": 1340,
+      "duration": "~6 hrs",
+      "description": "Through forest and riverside villages to Jagat.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Trek to Lokpa",
+      "altitude": "2,240 m",
+      "altitudeMeters": 2240,
+      "duration": "6-7 hrs",
+      "description": "Forest and terraced fields into the Tsum Valley at Lokpa.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Trek to Chumling",
+      "altitude": "2,386 m",
+      "altitudeMeters": 2386,
+      "duration": "4-5 hrs",
+      "description": "Down to the river and gently up to Chumling; optional monastery visit.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Trek to Rachen Gompa",
+      "altitude": "3,240 m",
+      "altitudeMeters": 3240,
+      "duration": "~6 hrs",
+      "description": "Climb to Rachen Gompa and meet the monks.",
+      "photos": []
+    },
+    {
+      "day": 7,
+      "title": "Trek to Nile (optional Mu Gompa 3,700 m)",
+      "altitude": "3,361 m",
+      "altitudeMeters": 3361,
+      "duration": "~6 hrs",
+      "description": "Walk to Nile with optional side trip to Mu Gompa (3,700 m).",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Return to Chumling",
+      "altitude": "2,386 m",
+      "altitudeMeters": 2386,
+      "duration": "6-7 hrs",
+      "description": "Descend back along the outward route to Chumling.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Trek to Deng",
+      "altitude": "1,860 m",
+      "altitudeMeters": 1860,
+      "duration": "~6 hrs",
+      "description": "Descend to Deng as the landscape dries out.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Trek to Namrung",
+      "altitude": "2,630 m",
+      "altitudeMeters": 2630,
+      "duration": "~6 hrs",
+      "description": "Steady climb with Manaslu range views to Namrung.",
+      "photos": []
+    },
+    {
+      "day": 11,
+      "title": "Trek to Lho",
+      "altitude": "3,180 m",
+      "altitudeMeters": 3180,
+      "duration": "~5 hrs",
+      "description": "Ascend to the Tibetan-style village of Lho.",
+      "photos": []
+    },
+    {
+      "day": 12,
+      "title": "Trek to Samagaon",
+      "altitude": "3,520 m",
+      "altitudeMeters": 3520,
+      "duration": "~6 hrs",
+      "description": "Walk to Samagaon; explore the village and monastery.",
+      "photos": []
+    },
+    {
+      "day": 13,
+      "title": "Trek to Samdo",
+      "altitude": "3,860 m",
+      "altitudeMeters": 3860,
+      "duration": "4-5 hrs",
+      "description": "Climb to Samdo near the Tibetan border.",
+      "photos": []
+    },
+    {
+      "day": 14,
+      "title": "Acclimatization day at Samdo",
+      "altitude": "3,875 m",
+      "altitudeMeters": 3875,
+      "description": "Acclimatization day; optional viewpoint hikes.",
+      "photos": []
+    },
+    {
+      "day": 15,
+      "title": "Trek to Larkya Phedi",
+      "altitude": "4,480 m",
+      "altitudeMeters": 4480,
+      "duration": "5-6 hrs",
+      "description": "Climb to Larkya Phedi, base for the pass.",
+      "photos": []
+    },
+    {
+      "day": 16,
+      "title": "Cross Larkya La (5,160 m) to Bimthang",
+      "altitude": "3,720 m",
+      "altitudeMeters": 3720,
+      "duration": "~8 hrs",
+      "description": "Early start over Larkya La (5,160 m), descend to Bimthang.",
+      "photos": []
+    },
+    {
+      "day": 17,
+      "title": "Trek to Dharapani",
+      "altitude": "1,963 m",
+      "altitudeMeters": 1963,
+      "duration": "6-7 hrs",
+      "description": "Descend through forest and villages to Dharapani.",
+      "photos": []
+    },
+    {
+      "day": 18,
+      "title": "Drive to Kathmandu via Besi Sahar",
+      "altitude": "1,400 m",
+      "altitudeMeters": 1400,
+      "duration": "8-9 hrs",
+      "description": "Drive via Besi Sahar to Kathmandu; farewell dinner.",
+      "photos": []
+    },
+    {
+      "day": 19,
+      "title": "Final departure",
+      "description": "Breakfast, free time, airport transfer (site numbers this day 18 again).",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "Dinner at cultural restaurant",
+    "Manaslu special permit"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "Manaslu special permit",
+    "Tsum Valley permit",
+    "TIMS card"
+  ],
+  "acclimatization": "Acclimatization day at Samdo (Day 14) before Larkya La (5,160 m).",
+  "faqs": [
+    {
+      "question": "What is the Manaslu Tsum Valley Trek?",
+      "answer": "Combines Manaslu views with the Tibetan-influenced Tsum Valley; usually 16-20 days."
+    },
+    {
+      "question": "What is the best time to trek in Manaslu Tsum Valley?",
+      "answer": "Spring and autumn; monsoon landslides and winter snow."
+    },
+    {
+      "question": "What is the difficulty level of the trek?",
+      "answer": "Moderate to challenging, with Larkya La at 5,160 m (16,930 ft)."
+    },
+    {
+      "question": "What permits do I need for the trek?",
+      "answer": "Manaslu special permit and TIMS card, plus a separate Tsum Valley permit, via a registered agency."
+    },
+    {
+      "question": "What should I pack for the trek?",
+      "answer": "Boots, layers, sleeping bag, waterproof jacket, sun protection, first-aid kit, refillable bottle."
+    },
+    {
+      "question": "Are there accommodations available along the trek?",
+      "answer": "Basic teahouses with meals; book ahead in peak season."
+    },
+    {
+      "question": "What kind of food can I expect on the trek?",
+      "answer": "Dal bhat, momo, thukpa; limited Western options."
+    },
+    {
+      "question": "Is it necessary to hire a guide for the trek?",
+      "answer": "Not mandatory but strongly recommended; porters available."
+    },
+    {
+      "question": "What are the key highlights of the Manaslu Tsum Valley Trek?",
+      "answer": "Manaslu views, Tsum Valley, Rachen and Mu Gompa, local Tsum culture."
+    }
+  ],
+  "heroImage": "/images/trips/manaslu-tsum-valley-trek/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/manaslu-tsum-valley-trek/photo-slide-1.jpg",
+      "alt": "Snow peak rising behind a wooded hill"
+    },
+    {
+      "image": "/images/trips/manaslu-tsum-valley-trek/photo-slide-2.jpg",
+      "alt": "Pack mules coming down a stone trail"
+    },
+    {
+      "image": "/images/trips/manaslu-tsum-valley-trek/photo-slide-3.jpg",
+      "alt": "Trekkers passing a stone wall below a snow peak"
+    },
+    {
+      "image": "/images/trips/manaslu-tsum-valley-trek/photo-slide-4.jpg",
+      "alt": "Wooden fence across golden pasture in front of white summits"
+    }
+  ],
+  "cardImage": "/images/trips/manaslu-tsum-valley-trek/cardImage.jpg",
+  "imageAlt": "Rocky glacial moraine stretching toward a line of snow-covered peaks",
+  "internalNotes": "Final day numbered 18 twice on page; Samdo 3,860 vs 3,875 m; hotel 'deluxe' vs '3-star'."
+}

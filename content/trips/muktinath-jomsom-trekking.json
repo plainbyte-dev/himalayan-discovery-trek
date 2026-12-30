@@ -1,0 +1,278 @@
+{
+  "name": "Muktinath Jomsom Trekking",
+  "status": "published",
+  "region": "mustang",
+  "sortOrder": 120,
+  "durationDays": 15,
+  "difficulty": "Moderate",
+  "offerPrice": 1070,
+  "regularPrice": 1200,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 1200
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 1070
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 1055
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 1040
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 1025
+    }
+  ],
+  "maxAltitudeMeters": 3710,
+  "maxAltitudeFeet": 12171,
+  "maxAltitudeLocation": "Muktinath",
+  "groupSize": "1-16",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star Kathmandu, 2-star Pokhara; teahouses on trek",
+  "meals": "Breakfast in Kathmandu & Pokhara; all meals on trek; farewell dinner",
+  "transport": "Tourist bus Kathmandu-Pokhara; Jomsom-Pokhara flight",
+  "dailyWalking": "5-7 hrs",
+  "connectivity": "Wi-Fi at many teahouses; local SIM works in most areas.",
+  "overview": "Kali Gandaki valley trek via Poon Hill to the Muktinath pilgrimage site, ending with a flight from Jomsom.",
+  "highlights": [
+    "Muktinath Temple (Hindu & Buddhist pilgrimage)",
+    "Annapurna and Dhaulagiri views",
+    "Kagbeni, Jomsom and Ghasa villages",
+    "Valleys to arid desert landscapes",
+    "Jomsom apple orchards; Thakali food",
+    "Poon Hill sunrise"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Kathmandu",
+      "altitude": "1,345 m",
+      "altitudeMeters": 1345,
+      "description": "Airport pickup, hotel check-in, trek briefing.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Kathmandu Valley sightseeing",
+      "description": "Tour Pashupatinath, Swayambhunath and Boudhanath; welcome dinner.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Drive to Pokhara",
+      "altitude": "833 m",
+      "altitudeMeters": 833,
+      "duration": "6-7 hrs",
+      "description": "Scenic bus ride to Pokhara; relax by the lake.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Drive to Nayapul, trek to Tikhedunga",
+      "altitude": "1,570 m",
+      "altitudeMeters": 1570,
+      "duration": "1 hr drive + 4-5 hrs",
+      "description": "Drive to Nayapul, trek along the Modi Khola to Tikhedunga.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Tikhedunga to Ghorepani",
+      "altitude": "2,874 m",
+      "altitudeMeters": 2874,
+      "duration": "5-6 hrs",
+      "description": "Stone-step climb to Ghorepani.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Poon Hill hike, trek to Tatopani",
+      "altitude": "1,190 m",
+      "altitudeMeters": 1190,
+      "duration": "1 hr up + 5-6 hrs",
+      "description": "Sunrise at Poon Hill, then descend through forest to Tatopani hot springs.",
+      "photos": []
+    },
+    {
+      "day": 7,
+      "title": "Tatopani to Ghasa",
+      "altitude": "2,010 m",
+      "altitudeMeters": 2010,
+      "duration": "5-6 hrs",
+      "description": "Follow the Kali Gandaki gorge to Ghasa.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Ghasa to Tukche",
+      "altitude": "2,586 m",
+      "altitudeMeters": 2586,
+      "duration": "5-6 hrs",
+      "description": "Climb to Tukche with Dhaulagiri and Annapurna views.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Tukche to Kagbeni",
+      "altitude": "2,810 m",
+      "altitudeMeters": 2810,
+      "duration": "5-6 hrs",
+      "description": "From green fields into arid terrain at Kagbeni.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Kagbeni to Muktinath",
+      "altitude": "3,802 m",
+      "altitudeMeters": 3802,
+      "duration": "6-7 hrs",
+      "description": "Longest climb to Muktinath; visit its temples and water spouts.",
+      "photos": [
+        {
+          "image": "/images/trips/muktinath-jomsom-trekking/photo-gallery-1.webp",
+          "alt": "White pagoda-style temple at Muktinath"
+        },
+        {
+          "image": "/images/trips/muktinath-jomsom-trekking/photo-slide-2.jpg",
+          "alt": "Pilgrims gathered outside the Muktinath temple"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "title": "Muktinath to Jomsom",
+      "altitude": "2,713 m",
+      "altitudeMeters": 2713,
+      "duration": "5-6 hrs",
+      "description": "Descend the Kali Gandaki valley to Jomsom.",
+      "photos": []
+    },
+    {
+      "day": 12,
+      "title": "Fly to Pokhara; sightseeing",
+      "duration": "~30 min flight",
+      "description": "Flight to Pokhara; Phewa Lake and World Peace Pagoda.",
+      "photos": []
+    },
+    {
+      "day": 13,
+      "title": "Leisure day in Pokhara",
+      "description": "Free day: optional paragliding, Mountain Museum or Sarangkot hike.",
+      "photos": []
+    },
+    {
+      "day": 14,
+      "title": "Drive to Kathmandu; farewell dinner",
+      "altitude": "1,345 m",
+      "altitudeMeters": 1345,
+      "duration": "6-7 hrs",
+      "description": "Drive back to Kathmandu; farewell dinner.",
+      "photos": []
+    },
+    {
+      "day": 15,
+      "title": "Transfer to airport",
+      "description": "Transfer to the international airport.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "2 nights Pokhara hotel",
+    "Tourist bus Kathmandu-Pokhara",
+    "Jomsom-Pokhara flight",
+    "Farewell dinner"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "ACAP",
+    "TIMS card"
+  ],
+  "acclimatization": "Gradual ascent; carry altitude and pain medication.",
+  "faqs": [
+    {
+      "question": "What is the Muktinath Jomsom Trek?",
+      "answer": "An Annapurna-region route ending at Muktinath, a Hindu and Buddhist pilgrimage site."
+    },
+    {
+      "question": "What is the best time to trek in Muktinath Jomsom?",
+      "answer": "Spring and autumn; winter very cold, monsoon wet and slippery."
+    },
+    {
+      "question": "What is the difficulty level of the trek?",
+      "answer": "Moderate with steep sections higher up; some fitness and experience help."
+    },
+    {
+      "question": "What permits do I need for the trek?",
+      "answer": "TIMS card and ACAP, from Kathmandu or Pokhara."
+    },
+    {
+      "question": "What should I pack for the trek?",
+      "answer": "Boots, warm layers, waterproof jacket, sleeping bag, sun protection, first-aid kit, refillable bottle."
+    },
+    {
+      "question": "Are there accommodations available along the trek?",
+      "answer": "Yes, teahouses with meals; book ahead in peak season."
+    },
+    {
+      "question": "What kind of food can I expect on the trek?",
+      "answer": "Dal bhat, momo, thukpa; limited Western food in remote areas, bring snacks."
+    },
+    {
+      "question": "Is it necessary to hire a guide for the trek?",
+      "answer": "Not mandatory but strongly recommended for first-timers."
+    },
+    {
+      "question": "What are the key highlights of the Muktinath Jomsom Trek?",
+      "answer": "Muktinath Temple's 108 water spouts and eternal flame, mountain views, traditional villages (page also names Marpha)."
+    }
+  ],
+  "heroImage": "/images/trips/muktinath-jomsom-trekking/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/muktinath-jomsom-trekking/photo-gallery-1.webp",
+      "alt": "White pagoda-style temple at Muktinath"
+    },
+    {
+      "image": "/images/trips/muktinath-jomsom-trekking/photo-slide-3.jpg",
+      "alt": "Caves carved into eroded sandstone cliffs"
+    },
+    {
+      "image": "/images/trips/muktinath-jomsom-trekking/photo-slide-2.jpg",
+      "alt": "Pilgrims gathered outside the Muktinath temple"
+    },
+    {
+      "image": "/images/trips/muktinath-jomsom-trekking/photo-slide-4.jpg",
+      "alt": "Dirt road through a wide, dry valley towards snowy peaks"
+    }
+  ],
+  "cardImage": "/images/trips/muktinath-jomsom-trekking/cardImage.jpg",
+  "imageAlt": "Eroded sandstone cliffs above a wide dry river valley, with snowy peaks behind",
+  "internalNotes": "Muktinath altitude 3,710 / 3,760 / 3,800 / 3,802 m in different sections."
+}

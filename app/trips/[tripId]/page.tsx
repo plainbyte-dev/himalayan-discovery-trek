@@ -1,56 +1,51 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, Clock, Gauge, Mountain, Users } from "lucide-react";
-import { EnquiryButton } from "@/components/enquiry/EnquiryProvider";
-import Paginated from "@/components/Paginated";
-import Reveal from "@/components/Reveal";
-import SectionHeading from "@/components/SectionHeading";
+import { ChevronRight } from "lucide-react";
 import AltitudeProfile from "@/components/trips/AltitudeProfile";
 import BookingBox from "@/components/trips/BookingBox";
 import Itinerary from "@/components/trips/Itinerary";
-import PageHero, { HeroMeta } from "@/components/trips/PageHero";
-import SectionNav from "@/components/trips/SectionNav";
-import TripCard, { SaveBadge } from "@/components/trips/TripCard";
+import RelatedTrips from "@/components/trips/RelatedTrips";
+import TripGallery from "@/components/trips/TripGallery";
 import {
   FaqList,
   Highlights,
   IncludesExcludes,
+  KeyFacts,
   PermitsAcclimatization,
   Section,
-  TripFacts,
+  TripDetails,
 } from "@/components/trips/TripSections";
 import TripadvisorReviews, { TripadvisorBadge } from "@/components/TripadvisorReviews";
-import { tripadvisor } from "@/data/contact";
+import { tripadvisorFallback } from "@/data/contact";
 import { siteUrl } from "@/data/site";
-import { tripImages } from "@/lib/images";
+import { getSiteData, getTrip } from "@/lib/content";
 import {
   altitudePoints,
-  bookingPolicy,
-  company,
-  formatNumber,
-  getTrip,
-  NEPAL_PATH,
-  nepalTrips,
+  destinationPath,
   pricedTiers,
-  regionPath,
   similarTrips,
   toSummary,
   tripMetaDescription,
   tripPath,
+  type Company,
   type Trip,
 } from "@/lib/trips";
 
 type Props = { params: Promise<{ tripId: string }> };
 
 export const dynamicParams = false;
-export const generateStaticParams = () => nepalTrips.map((t) => ({ tripId: t.id }));
+export async function generateStaticParams() {
+  return (await getSiteData()).trips.map((t) => ({ tripId: t.id }));
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const trip = getTrip((await params).tripId);
+  const trip = await getTrip((await params).tripId);
   if (!trip) return {};
+  const { company } = await getSiteData();
   const title = `${trip.name} – ${trip.durationDays} Days | ${company.name}`;
   const description = tripMetaDescription(trip);
-  const image = tripImages(trip.id);
+  const image = trip.images;
   return {
     title,
     description,
@@ -60,14 +55,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: tripPath(trip),
       title,
       description,
-      images: [{ url: image.hero, width: 2560, height: 1440, alt: image.alt }],
+      images: [{ url: image.hero, alt: image.alt }],
     },
     twitter: { card: "summary_large_image", title, description, images: [image.hero] },
   };
 }
 
 /** schema.org TouristTrip, built only from the trip data. */
-function tripJsonLd(trip: Trip) {
+function tripJsonLd(trip: Trip, company: Company) {
   const url = `${siteUrl}${tripPath(trip)}`;
   return {
     "@context": "https://schema.org",
@@ -75,7 +70,7 @@ function tripJsonLd(trip: Trip) {
     name: trip.name,
     description: trip.overview,
     url,
-    image: `${siteUrl}${tripImages(trip.id).hero}`,
+    image: `${siteUrl}${trip.images.hero}`,
     touristType: "Trekking",
     itinerary: {
       "@type": "ItemList",
@@ -104,113 +99,101 @@ function tripJsonLd(trip: Trip) {
   };
 }
 
-const SECTIONS = [
-  { id: "overview", label: "Overview" },
-  { id: "itinerary", label: "Itinerary" },
-  { id: "includes", label: "Includes" },
-  { id: "permits", label: "Permits" },
-  { id: "faqs", label: "FAQs" },
-];
-
 export default async function TripPage({ params }: Props) {
-  const trip = getTrip((await params).tripId);
+  const trip = await getTrip((await params).tripId);
   if (!trip) notFound();
+  const { company, bookingPolicy, trips } = await getSiteData();
 
-  const images = tripImages(trip.id);
   const points = altitudePoints(trip);
-  const similar = similarTrips(trip);
-  const navLinks = SECTIONS.filter((s) => s.id !== "faqs" || trip.faqs.length > 0);
+  const similar = similarTrips(trip, trips, 8); // enough to fill the strip on wide screens
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(tripJsonLd(trip)).replace(/</g, "\\u003c") }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(tripJsonLd(trip, company)).replace(/</g, "\\u003c") }}
       />
 
-      <PageHero
-        heightClass="h-[80vh] min-h-[600px] supports-[height:100svh]:h-[80svh]"
-        image={images.hero}
-        alt={images.alt}
-        eyebrow={`${trip.region} Region`}
-        title={trip.name}
-        crumbs={[
-          { label: "Nepal", href: NEPAL_PATH },
-          { label: trip.region, href: regionPath(trip.region) },
-          { label: trip.name },
-        ]}
-      >
-        <HeroMeta
-          items={[
-            { icon: Clock, label: `${trip.durationDays} days` },
-            { icon: Gauge, label: trip.difficulty },
-            {
-              icon: Mountain,
-              label: `Max ${formatNumber(trip.maxAltitude.meters)} m (${formatNumber(trip.maxAltitude.feet)} ft)`,
-            },
-            { icon: Users, label: `Group ${trip.groupSize}` },
-          ]}
-        />
-        <div className="mt-8 flex flex-wrap items-center gap-3">
-          <EnquiryButton mode="booking" tripId={trip.id} className="btn-primary">
-            Book This Trek
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </EnquiryButton>
-          <EnquiryButton tripId={trip.id} className="btn-ghost py-3">
-            Enquire
-          </EnquiryButton>
-          <SaveBadge amount={trip.price.saving} className="ml-1 px-4 py-1.5 text-sm" />
-        </div>
-      </PageHero>
+      <TripGallery hero={{ src: trip.images.hero, alt: trip.images.alt }} photos={trip.gallery} />
 
-      <SectionNav links={navLinks} />
+      <div className="container-page grid gap-12 py-10 lg:grid-cols-[minmax(0,1fr)_minmax(320px,30%)] lg:gap-16 lg:py-14">
+        <div className="min-w-0 space-y-14 lg:space-y-16">
+          <header>
+            <nav aria-label="Breadcrumb">
+              <ol className="flex flex-wrap items-center gap-1 text-sm text-slate">
+                <li>
+                  <Link href={destinationPath(trip.destinationSlug)} className="rounded hover:text-navy hover:underline">
+                    {trip.country}
+                  </Link>
+                </li>
+                <li className="flex items-center gap-1">
+                  <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  <Link href={trip.regionHref} className="rounded hover:text-navy hover:underline">
+                    {trip.region}
+                  </Link>
+                </li>
+                <li aria-current="page" className="flex items-center gap-1 font-medium text-navy">
+                  <ChevronRight className="h-3.5 w-3.5 text-slate" aria-hidden="true" />
+                  {trip.name}
+                </li>
+              </ol>
+            </nav>
+            <h1 className="mt-4 font-display text-5xl leading-none text-navy sm:text-6xl lg:text-7xl">{trip.name}</h1>
+            <p className="mt-5 max-w-3xl text-lg leading-relaxed text-slate">{trip.overview}</p>
+            <KeyFacts trip={trip} />
+          </header>
 
-      <div className="container-page grid gap-12 py-14 lg:grid-cols-[minmax(0,1fr)_minmax(320px,35%)] lg:gap-14 lg:py-20">
-        <div className="min-w-0 space-y-20">
-          <Section id="overview" eyebrow="The Journey" title={`About the ${trip.name}`}>
-            <p className="max-w-3xl text-lg leading-relaxed text-slate">{trip.overview}</p>
-            <TripFacts trip={trip} />
+          <Section id="overview" title="Trip Overview">
+            {trip.highlights.length > 0 && <Highlights items={trip.highlights} />}
+            <TripDetails trip={trip} />
           </Section>
 
-          {trip.highlights.length > 0 && <Highlights items={trip.highlights} />}
+          <Section id="includes" title="What's Included">
+            <IncludesExcludes includes={trip.includes} excludes={trip.excludes} />
+          </Section>
+
+          <Section id="itinerary" title="Itinerary">
+            <Itinerary days={trip.itinerary} />
+          </Section>
 
           {/* A line needs at least two points; trips with fewer listed altitudes skip the chart */}
           {points.length >= 2 && (
-            <Section eyebrow="Altitude Profile" title="How High You'll Go">
+            <Section title="How High You'll Go">
               <AltitudeProfile points={points} totalDays={trip.durationDays} />
             </Section>
           )}
 
-          <Section id="itinerary" eyebrow="Day by Day" title="Itinerary">
-            <Itinerary days={trip.itinerary} />
-          </Section>
-
-          <Section id="includes" eyebrow="What's Covered" title="Includes & Excludes">
-            <IncludesExcludes includes={trip.includes} excludes={trip.excludes} />
-          </Section>
-
-          <Section id="permits" eyebrow="Before You Go" title="Permits & Acclimatization">
+          <Section id="permits" title="Permits & Acclimatization">
             <PermitsAcclimatization permits={trip.permits} acclimatization={trip.acclimatization} />
           </Section>
 
           {trip.faqs.length > 0 && (
-            <Section id="faqs" eyebrow="Good to Know" title="FAQs">
+            <Section id="faqs" title="FAQs">
               <FaqList faqs={trip.faqs} />
             </Section>
           )}
         </div>
 
-        <aside className="lg:sticky lg:top-20 lg:self-start">
+        <aside className="lg:sticky lg:top-6 lg:self-start">
           <BookingBox
             tripId={trip.id}
             tripName={trip.name}
+            durationDays={trip.durationDays}
+            routeLabel={
+              trip.startPoint === trip.endPoint
+                ? `Starts and ends in ${trip.startPoint}`
+                : `${trip.startPoint} to ${trip.endPoint}`
+            }
+            bestSeason={trip.bestSeason.join(", ")}
+            groupSize={trip.groupSize}
+            includes={trip.includes}
             offerPrice={trip.price.offerPerPerson}
             regularPrice={trip.price.regularPerPerson}
             tiers={pricedTiers(trip)}
             policy={bookingPolicy}
             whatsapp={company.whatsapp}
             tripadvisorBadge={
-              <TripadvisorBadge fallback={{ ...company.tripadvisor, href: tripadvisor.href }} />
+              <TripadvisorBadge fallback={tripadvisorFallback(company)} />
             }
           />
         </aside>
@@ -219,23 +202,7 @@ export default async function TripPage({ params }: Props) {
       <TripadvisorReviews />
 
       {similar.length > 0 && (
-        <section className="bg-glacier py-20 lg:py-28">
-          <div className="container-page">
-            <Reveal>
-              <SectionHeading eyebrow="You may also like" title="Similar Treks" />
-            </Reveal>
-            <div className="mt-12">
-              <Paginated
-                label="Similar treks"
-                perPage={3}
-                listClassName="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
-                items={similar.map((t) => (
-                  <TripCard key={t.id} trip={toSummary(t)} />
-                ))}
-              />
-            </div>
-          </div>
-        </section>
+        <RelatedTrips eyebrow="You may also like" title="Similar Treks" trips={similar.map(toSummary)} />
       )}
     </>
   );

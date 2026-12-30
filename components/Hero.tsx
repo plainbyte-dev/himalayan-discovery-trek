@@ -1,8 +1,11 @@
 import Image from "next/image";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import Reveal from "@/components/Reveal";
+import { getSiteData } from "@/lib/content";
 
-export default function Hero() {
+export default async function Hero() {
+  const { hero } = (await getSiteData()).homepage;
+
   return (
     // Exactly one screen tall (svh avoids mobile browser-bar jumps; h-screen is the fallback)
     <section id="top" className="relative flex h-screen min-h-[560px] items-end overflow-hidden supports-[height:100svh]:h-[100svh]">
@@ -27,16 +30,13 @@ export default function Hero() {
       {/* Bottom padding lifts the text clear of the white fade */}
       <div className="container-page relative pb-48 text-center sm:pb-52">
         <Reveal className="mx-auto flex max-w-3xl flex-col items-center">
-          <p className="eyebrow text-saffron drop-shadow-[0_1px_6px_rgba(14,42,71,0.9)]">Himalayan Discovery Trek</p>
+          <p className="eyebrow text-saffron drop-shadow-[0_1px_6px_rgba(14,42,71,0.9)]">{hero.eyebrow}</p>
           <h1 className="mt-4 font-display text-6xl leading-[0.95] text-white drop-shadow-lg sm:text-7xl lg:text-8xl">
-            Discover the <span className="text-saffron">Himalayas</span>
+            {hero.title} <span className="text-saffron">{hero.highlight}</span>
           </h1>
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg">
-            Life-changing journeys through towering mountains, living culture and true adventure, guided by people
-            who call these trails home.
-          </p>
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg">{hero.intro}</p>
           <a href="#destinations" className="btn-primary mt-8">
-            Explore Destinations
+            {hero.button}
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>
         </Reveal>

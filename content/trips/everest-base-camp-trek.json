@@ -1,0 +1,291 @@
+{
+  "name": "Everest Base Camp Trek",
+  "status": "published",
+  "region": "everest",
+  "sortOrder": 10,
+  "durationDays": 15,
+  "difficulty": "Moderate",
+  "offerPrice": 1120,
+  "regularPrice": 1305,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 1305
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 1120
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 1100
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 1080
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 1060
+    }
+  ],
+  "maxAltitudeMeters": 5545,
+  "maxAltitudeFeet": 18192,
+  "maxAltitudeLocation": "Kala Patthar",
+  "groupSize": "1-10",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star hotel in Kathmandu; teahouses on trek",
+  "meals": "Breakfast in Kathmandu; all meals on trek; welcome & farewell dinners",
+  "transport": "Kathmandu-Lukla-Kathmandu flights; ground transport per itinerary",
+  "connectivity": "Limited; paid Wi-Fi at some teahouses; SIM intermittent higher up.",
+  "overview": "Classic Khumbu trek to Everest Base Camp (5,364 m) and Kala Patthar with acclimatization days and Sherpa culture.",
+  "highlights": [
+    "Kathmandu UNESCO sites: Swayambhunath, Pashupatinath, Boudhanath",
+    "Scenic mountain flight to Lukla",
+    "Acclimatize in Namche Bazaar (Everest View Hotel hike)",
+    "Tengboche Monastery with Everest & Ama Dablam views",
+    "Everest Base Camp and the Khumbu Icefall",
+    "Kala Patthar sunrise over Everest",
+    "Teahouse stays and Sherpa hospitality"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Kathmandu",
+      "altitude": "1,400 m",
+      "altitudeMeters": 1400,
+      "description": "Airport pickup, hotel transfer and welcome dinner.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Kathmandu sightseeing and trek preparation",
+      "altitude": "1,400 m",
+      "altitudeMeters": 1400,
+      "description": "Morning tour of Swayambhunath, Pashupatinath and Boudhanath; collect gear and permits; trek briefing.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Fly to Lukla, trek to Phakding",
+      "altitude": "2,800 m",
+      "altitudeMeters": 2800,
+      "duration": "3-4 hrs",
+      "description": "Flight to Lukla, then a walk along the Dudh Koshi River to Phakding.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Trek to Namche Bazaar",
+      "altitude": "3,440 m",
+      "altitudeMeters": 3440,
+      "duration": "5-6 hrs",
+      "description": "Climb through pine forest and over suspension bridges to Namche; possible first view of Everest.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Acclimatization day in Namche",
+      "altitude": "3,440 m",
+      "altitudeMeters": 3440,
+      "description": "Rest and acclimatize; optional Everest View Hotel hike and Sherpa culture museum.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Trek to Tengboche",
+      "altitude": "3,860 m",
+      "altitudeMeters": 3860,
+      "duration": "5-6 hrs",
+      "description": "Walk to Tengboche Monastery to see monks at prayer, with Ama Dablam views.",
+      "photos": [
+        {
+          "image": "/images/trips/everest-base-camp-trek/tengboche-sunset.jpg",
+          "alt": "Golden evening light on Lhotse and Ama Dablam above the lodges at Tengboche"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Trek to Dingboche",
+      "altitude": "4,410 m",
+      "altitudeMeters": 4410,
+      "duration": "5-6 hrs",
+      "description": "Through valleys and Sherpa villages into more rugged terrain with wide mountain views.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Acclimatization day in Dingboche",
+      "altitude": "4,410 m",
+      "altitudeMeters": 4410,
+      "description": "Rest day for acclimatization (site text repeats Day 7).",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Trek to Lobuche",
+      "altitude": "4,940 m",
+      "altitudeMeters": 4940,
+      "duration": "5-6 hrs",
+      "description": "Climb past memorials to Everest climbers, with Nuptse views, to Lobuche.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Trek to Everest Base Camp and Gorak Shep",
+      "altitude": "5,364 m",
+      "altitudeMeters": 5364,
+      "duration": "3-4 hrs to Gorak Shep",
+      "description": "Reach Gorak Shep for lunch, continue to Everest Base Camp, return to Gorak Shep.",
+      "photos": [
+        {
+          "image": "/images/trips/everest-base-camp-trek/base-camp-rock.jpg",
+          "alt": "Trekkers celebrating at the painted Everest Base Camp 5364 m rock"
+        },
+        {
+          "image": "/images/trips/everest-base-camp-trek/trekkers-near-base-camp.jpg",
+          "alt": "Two smiling trekkers in front of snowy peaks near Everest Base Camp"
+        },
+        {
+          "image": "/images/trips/everest-base-camp-trek/photo-slide-1.jpg",
+          "alt": "Yellow signboard pointing the way to Everest Base Camp"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "title": "Hike to Kala Patthar, trek to Pheriche",
+      "altitude": "5,545 m",
+      "altitudeMeters": 5545,
+      "description": "Kala Patthar hike and descent to Pheriche (site text repeats Day 10).",
+      "photos": []
+    },
+    {
+      "day": 12,
+      "title": "Trek to Namche Bazaar",
+      "altitude": "3,440 m",
+      "altitudeMeters": 3440,
+      "description": "Return to Namche Bazaar (site text repeats Day 10).",
+      "photos": []
+    },
+    {
+      "day": 13,
+      "title": "Trek to Lukla",
+      "altitude": "2,800 m",
+      "altitudeMeters": 2800,
+      "duration": "6-7 hrs",
+      "description": "Descend through villages and forest to Lukla; farewell dinner.",
+      "photos": []
+    },
+    {
+      "day": 14,
+      "title": "Fly to Kathmandu",
+      "altitude": "1,400 m",
+      "altitudeMeters": 1400,
+      "description": "Morning flight to Kathmandu, hotel transfer, free time in Thamel.",
+      "photos": []
+    },
+    {
+      "day": 15,
+      "title": "Departure",
+      "description": "Free time for shopping or sightseeing, then airport transfer.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "3 nights Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All trek meals; welcome & farewell dinners",
+    "Airport transfers",
+    "Domestic flights incl. taxes",
+    "Sagarmatha National Park permit & TIMS",
+    "Licensed English-speaking guide; porter (1 per 2 trekkers)",
+    "Down jacket & sleeping bag (returnable)",
+    "Trekking map, medical kit, briefing"
+  ],
+  "excludes": [
+    "International flights",
+    "Nepal visa fee",
+    "Travel insurance (mandatory)",
+    "Personal trekking gear",
+    "Personal expenses",
+    "Alcohol, soft drinks, bottled water",
+    "Extra Kathmandu nights and meals",
+    "Tips"
+  ],
+  "permits": [
+    "TIMS card",
+    "Sagarmatha National Park permit"
+  ],
+  "acclimatization": "Acclimatization days at Namche (Day 5) and Dingboche (Day 8); guides monitor trekkers; altitude medication on kit list.",
+  "faqs": [
+    {
+      "question": "What is the Everest Base Camp Trek?",
+      "answer": "A roughly 12-15 day trek through the Khumbu to the foot of Everest, topping out around 5,364 m (17,598 ft)."
+    },
+    {
+      "question": "What is the best time to trek to Everest Base Camp?",
+      "answer": "Spring (Mar-May) and autumn (Sep-Nov); winter is very cold and the Jun-Aug monsoon is wet."
+    },
+    {
+      "question": "What level of fitness is required for the trek?",
+      "answer": "Moderate fitness; prepare with hiking or cardio for long days on rough ground."
+    },
+    {
+      "question": "How do I prepare for the trek?",
+      "answer": "Train, get proper boots, warm clothing and a high-altitude sleeping bag, and learn altitude-sickness signs and hydration habits."
+    },
+    {
+      "question": "Do I need a guide and porter?",
+      "answer": "Independent trekking is possible but a guide and porter are strongly recommended; the porter carries your gear."
+    },
+    {
+      "question": "What kind of accommodation can I expect?",
+      "answer": "Teahouses with shared, usually twin, rooms; most serve meals."
+    },
+    {
+      "question": "Is it safe to trek in the Everest region?",
+      "answer": "Generally yes with a reputable company; guides are first-aid trained and manage weather and acclimatization."
+    },
+    {
+      "question": "What permits do I need for the trek?",
+      "answer": "TIMS card and Sagarmatha National Park permit; the company arranges both."
+    },
+    {
+      "question": "How can I stay connected during the trek?",
+      "answer": "Limited: paid Wi-Fi at some teahouses; a local SIM works intermittently higher up."
+    },
+    {
+      "question": "What is the cost of the Everest Base Camp Trek?",
+      "answer": "Package covers lodging, meals, guide/porter, permits and transport; US$1,120 pp for 2-4 people vs US$1,305 solo."
+    }
+  ],
+  "heroImage": "/images/trips/everest-base-camp-trek/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/everest-base-camp-trek/tengboche-sunset.jpg",
+      "alt": "Golden evening light on Lhotse and Ama Dablam above the lodges at Tengboche"
+    },
+    {
+      "image": "/images/trips/everest-base-camp-trek/trekkers-near-base-camp.jpg",
+      "alt": "Two smiling trekkers in front of snowy peaks near Everest Base Camp"
+    },
+    {
+      "image": "/images/trips/everest-base-camp-trek/base-camp-rock.jpg",
+      "alt": "Trekkers celebrating at the painted Everest Base Camp 5364 m rock"
+    },
+    {
+      "image": "/images/trips/everest-base-camp-trek/prayer-flags-ama-dablam.jpg",
+      "alt": "Trekker in an orange hat with arms raised beside prayer flags, facing Ama Dablam"
+    }
+  ],
+  "cardImage": "/images/trips/everest-base-camp-trek/cardImage.jpg",
+  "imageAlt": "Trekker in a red jacket standing beside a stone cairn, looking down a cloud-filled Khumbu valley",
+  "internalNotes": "Kala Patthar listed as 5,545 m and 5,643 m; some day descriptions repeat text from other days."
+}

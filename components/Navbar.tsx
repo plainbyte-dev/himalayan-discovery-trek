@@ -6,9 +6,12 @@ import { Menu, X } from "lucide-react";
 import { useEnquiry } from "@/components/enquiry/EnquiryProvider";
 import Logo from "@/components/Logo";
 import SocialIcons from "@/components/SocialIcons";
-import { navLinks } from "@/data/site";
+import type { NavLink, SocialLink } from "@/data/site";
 
-export default function Navbar() {
+type NavbarProps = { navLinks: NavLink[]; socialLinks: SocialLink[] };
+
+/** Client navbar; render it through <SiteNavbar /> so its links come from the CMS. */
+export default function Navbar({ navLinks, socialLinks }: NavbarProps) {
   const [open, setOpen] = useState(false);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const { open: openEnquiry } = useEnquiry();
@@ -68,7 +71,7 @@ export default function Navbar() {
       </header>
 
       {/* Fixed vertical social rail on the right edge (desktop) */}
-      <SocialIcons className="fixed right-4 top-1/2 z-20 hidden -translate-y-1/2 flex-col gap-3 md:flex" />
+      <SocialIcons links={socialLinks} className="fixed right-4 top-1/2 z-20 hidden -translate-y-1/2 flex-col gap-3 md:flex" />
 
       {/* Mobile slide-in drawer */}
       <AnimatePresence>
@@ -128,7 +131,7 @@ export default function Navbar() {
                 Enquire
               </button>
 
-              <SocialIcons className="mt-auto flex gap-3" itemClassName="ring-glacier" />
+              <SocialIcons links={socialLinks} className="mt-auto flex gap-3" itemClassName="ring-glacier" />
             </motion.div>
           </>
         )}

@@ -1,0 +1,200 @@
+{
+  "name": "Helambu Valley Trekking",
+  "status": "published",
+  "region": "langtang",
+  "sortOrder": 100,
+  "durationDays": 10,
+  "difficulty": "Moderate",
+  "offerPrice": 795,
+  "regularPrice": 905,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 905
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 795
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 780
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 765
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 750
+    }
+  ],
+  "maxAltitudeMeters": 3650,
+  "maxAltitudeFeet": 11975,
+  "maxAltitudeLocation": "Tharepati",
+  "groupSize": "1-16",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star hotel in Kathmandu; teahouses on trek",
+  "meals": "Breakfast in Kathmandu; all meals on trek; welcome dinner",
+  "transport": "Private vehicle",
+  "distance": "70-90 km",
+  "overview": "Quiet trek just north of Kathmandu through Tamang and Sherpa (Hyolmo) villages with Langtang and Jugal views.",
+  "highlights": [
+    "Langtang Himal and Jugal views",
+    "Village monasteries and stupas",
+    "Rhododendron forests and birdlife",
+    "Quiet trails close to Kathmandu",
+    "Local food: momos, dal bhat",
+    "Homestay-style village interaction"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Kathmandu",
+      "altitude": "1,300 m",
+      "altitudeMeters": 1300,
+      "description": "Airport pickup to hotel; welcome dinner with guide.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Kathmandu sightseeing and trek preparation",
+      "description": "Visit three UNESCO sites; trek briefing and gear check.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Drive to Sundarijal, trek to Chisopani",
+      "altitude": "2,140 m",
+      "altitudeMeters": 2140,
+      "description": "Drive to Sundarijal, hike through forest and villages to Chisopani.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Chisopani to Gul Bhanjyang",
+      "altitude": "2,140 m",
+      "altitudeMeters": 2140,
+      "description": "Steep start, then pine forest and terraces to Gul Bhanjyang.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Gul Bhanjyang to Tharepati",
+      "altitude": "3,640 m",
+      "altitudeMeters": 3640,
+      "description": "Climb to Tharepati, the route's high point, with Langtang and Jugal views.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Tharepati to Melamchigaon",
+      "altitude": "2,530 m",
+      "altitudeMeters": 2530,
+      "description": "Descend through forest to a Sherpa village with a monastery.",
+      "photos": []
+    },
+    {
+      "day": 7,
+      "title": "Melamchigaon to Tarke Gyang",
+      "altitude": "2,590 m",
+      "altitudeMeters": 2590,
+      "description": "Easier walk through terraces to the large village of Tarke Gyang.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Tarke Gyang to Sermathang",
+      "altitude": "2,610 m",
+      "altitudeMeters": 2610,
+      "description": "Short final day to Sermathang and its gompa.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Sermathang to Melamchi Pul Bazaar, drive to Kathmandu",
+      "description": "Descend to Melamchi Pul Bazaar, drive to Kathmandu, farewell dinner.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Departure",
+      "description": "Breakfast and airport transfer.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "Welcome dinner",
+    "Private vehicle transport"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "Langtang National Park permit",
+    "TIMS card"
+  ],
+  "acclimatization": "Gradual gain with nights at varied altitudes; guides trained in altitude-sickness prevention.",
+  "faqs": [
+    {
+      "question": "What is the Helambu Valley Trek?",
+      "answer": "A scenic 6-10 day Langtang-region route with Tamang and Sherpa villages and Himalayan views."
+    },
+    {
+      "question": "What is the best time to trek in Helambu Valley?",
+      "answer": "Spring and autumn; winter (Dec-Feb) is cold and monsoon (Jun-Aug) wet and slippery."
+    },
+    {
+      "question": "What is the difficulty level of the trek?",
+      "answer": "Moderate with some steep ups and downs; basic fitness needed."
+    },
+    {
+      "question": "What permits do I need for the Helambu Valley Trek?",
+      "answer": "TIMS card and Langtang National Park permit; check current rules."
+    },
+    {
+      "question": "What should I pack for the trek?",
+      "answer": "Boots, warm and waterproof layers, sleeping bag, first-aid kit, poles, bottle, sunscreen, hat."
+    },
+    {
+      "question": "Are there accommodations available along the trek?",
+      "answer": "Yes, basic teahouses to better lodges with meals; book ahead in peak season."
+    },
+    {
+      "question": "What kind of food can I expect on the trek?",
+      "answer": "Mostly dal bhat and curries, some pasta and pancakes; carry snacks."
+    },
+    {
+      "question": "Is it necessary to hire a guide for the trek?",
+      "answer": "Not required but strongly recommended for first-timers; porters available."
+    },
+    {
+      "question": "What are the key highlights of the Helambu Valley Trek?",
+      "answer": "Langtang views, Melamchi Gaon and Tarkeghyang villages, monasteries, forests and terraces."
+    }
+  ],
+  "heroImage": "/images/trips/helambu-valley-trekking/heroImage.jpg",
+  "gallery": [],
+  "cardImage": "/images/trips/helambu-valley-trekking/cardImage.jpg",
+  "imageAlt": "Gold-topped Buddhist stupa with prayer flag poles on a grassy hilltop",
+  "internalNotes": "Overview says ~4,600 m at Tharepati but itinerary says 3,640 m; Days 3 & 4 both 2,140 m."
+}

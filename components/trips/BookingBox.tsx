@@ -1,8 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowRight, Check, MessageCircle } from "lucide-react";
+import { ArrowRight, Bed, CalendarDays, Check, Compass, MessageCircle, Plane, Users, Utensils } from "lucide-react";
 import { useEnquiry } from "@/components/enquiry/EnquiryProvider";
+import { SaveBadge } from "@/components/trips/TripCard";
 import { formatPrice, paxLabel, whatsappHref } from "@/lib/format";
 
 type Tier = { pax: string; pricePerPerson: number };
@@ -10,6 +11,12 @@ type Tier = { pax: string; pricePerPerson: number };
 type BookingBoxProps = {
   tripId: string;
   tripName: string;
+  durationDays: number;
+  /** e.g. "Kathmandu to Lukla" */
+  routeLabel: string;
+  bestSeason: string;
+  groupSize: string;
+  includes: string[];
   offerPrice: number;
   regularPrice: number;
   /** Only tiers with a price; null tiers are removed upstream */
@@ -20,6 +27,14 @@ type BookingBoxProps = {
   tripadvisorBadge?: React.ReactNode;
 };
 
+/** Icon tiles for the big-ticket inclusions; each shows only if the trip's own list mentions it. */
+const PERKS = [
+  { icon: Plane, label: "Flights", match: /flight/i },
+  { icon: Bed, label: "Stay", match: /hotel|teahouse|lodge|accommodation/i },
+  { icon: Utensils, label: "Meals", match: /meal/i },
+  { icon: Compass, label: "Guide", match: /guide|trek leader/i },
+];
+
 /**
  * Booking panel (sticky sidebar on desktop, in-flow on mobile) plus a fixed mobile
  * bottom bar. Both share the selected group size.
@@ -27,6 +42,11 @@ type BookingBoxProps = {
 export default function BookingBox({
   tripId,
   tripName,
+  durationDays,
+  routeLabel,
+  bestSeason,
+  groupSize,
+  includes,
   offerPrice,
   regularPrice,
   tiers,
@@ -40,6 +60,8 @@ export default function BookingBox({
   const tier = tiers[tierIndex];
   const price = tier?.pricePerPerson ?? offerPrice;
 
+  const perks = PERKS.filter((p) => includes.some((item) => p.match.test(item)));
+
   const book = () => open({ mode: "booking", tripId, groupSize: tier?.pax });
   const enquiryHref = whatsapp
     ? whatsappHref(whatsapp, `Hi, I'm interested in the ${tripName}${tier ? ` for ${paxLabel(tier.pax)}` : ""}.`)
@@ -48,9 +70,15 @@ export default function BookingBox({
   return (
     <>
       <section aria-label="Book this trek" className="rounded-3xl bg-white p-6 shadow-xl shadow-navy/10 sm:p-7">
-        <p className="eyebrow text-muted">From</p>
-        <p className="mt-1 flex flex-wrap items-baseline gap-x-3">
-          <span className="font-display text-5xl leading-none text-navy" aria-live="polite">
+        <div className="flex items-start justify-between gap-3">
+          <div>
+            <p className="text-2xl font-bold text-navy">{durationDays} days</p>
+            <p className="mt-0.5 text-sm text-slate">{routeLabel}</p>
+          </div>
+          <SaveBadge amount={regularPrice - price} />
+        </div>
+        <p className="mt-5 flex flex-wrap items-baseline gap-x-3">
+          <span className="text-4xl font-bold leading-none tracking-tight text-navy" aria-live="polite">
             {formatPrice(price)}
           </span>
           {regularPrice > price && (
@@ -61,6 +89,32 @@ export default function BookingBox({
           )}
         </p>
         <p className="mt-1 text-sm text-slate">per person{tier ? ` · ${paxLabel(tier.pax)}` : ""}</p>
+
+        <ul className="mt-5 space-y-2 text-sm text-slate">
+          {bestSeason && (
+            <li className="flex items-center gap-2.5">
+              <CalendarDays className="h-4 w-4 shrink-0 text-saffron-text" aria-hidden="true" />
+              Best season {bestSeason}
+            </li>
+          )}
+          <li className="flex items-center gap-2.5">
+            <Users className="h-4 w-4 shrink-0 text-saffron-text" aria-hidden="true" />
+            Group size {groupSize}
+          </li>
+        </ul>
+
+        {tripadvisorBadge && <div className="mt-5">{tripadvisorBadge}</div>}
+
+        {perks.length > 0 && (
+          <ul aria-label="Included" className="mt-5 flex divide-x divide-line rounded-2xl border border-line py-4">
+            {perks.map(({ icon: Icon, label }) => (
+              <li key={label} className="flex-1 text-center text-xs font-semibold text-navy">
+                <Icon className="mx-auto mb-1.5 h-5 w-5" aria-hidden="true" />
+                {label}
+              </li>
+            ))}
+          </ul>
+        )}
 
         {tiers.length > 1 && (
           <fieldset className="mt-6">
@@ -110,8 +164,6 @@ export default function BookingBox({
             ))}
           </ul>
         )}
-
-        {tripadvisorBadge && <div className="mt-5">{tripadvisorBadge}</div>}
       </section>
 
       {/* Mobile bottom bar */}

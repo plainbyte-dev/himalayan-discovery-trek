@@ -8,45 +8,43 @@ import SectionHeading from "@/components/SectionHeading";
 import PageHero, { HeroMeta } from "@/components/trips/PageHero";
 import TripCard from "@/components/trips/TripCard";
 import { regionCopy } from "@/data/regions";
-import { regionImages } from "@/lib/images";
-import {
-  company,
-  daysRange,
-  formatNumber,
-  formatPrice,
-  getRegion,
-  NEPAL_PATH,
-  regionPath,
-  regions,
-  toSummary,
-  tripStats,
-} from "@/lib/trips";
+import { getRegion, getSiteData } from "@/lib/content";
+import { daysRange, formatNumber, formatPrice, toSummary, tripStats } from "@/lib/trips";
 
-type Props = { params: Promise<{ region: string }> };
+type Props = { params: Promise<{ destination: string; region: string }> };
 
-// Only regions present in the data exist; anything else 404s
+// Only regions with published trips get a page; anything else 404s
 export const dynamicParams = false;
-export const generateStaticParams = () => regions.map((r) => ({ region: r.slug }));
+export async function generateStaticParams() {
+  return (await getSiteData()).regions.map((r) => ({ destination: r.destination.slug, region: r.slug }));
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const region = getRegion((await params).region);
+  const { destination, region: regionSlug } = await params;
+  const region = await getRegion(destination, regionSlug);
   if (!region) return {};
+  const { company } = await getSiteData();
   const s = tripStats(region.trips);
+  const country = region.destination.name;
   return {
-    title: `${region.name} Region Treks in Nepal | ${company.name}`,
-    description: `${s.count} ${region.name} region treks in Nepal: ${daysRange(s.minDays, s.maxDays)}, up to ${formatNumber(s.highest)} m, from ${formatPrice(s.fromPrice)} per person. ${region.trips.map((t) => t.name).join(", ")}.`,
-    alternates: { canonical: regionPath(region.name) },
+    title: `${region.name} Region Treks in ${country} | ${company.name}`,
+    description: `${s.count} ${region.name} region treks in ${country}: ${daysRange(s.minDays, s.maxDays)}, up to ${formatNumber(s.highest)} m, from ${formatPrice(s.fromPrice)} per person. ${region.trips.map((t) => t.name).join(", ")}.`,
+    alternates: { canonical: region.href },
   };
 }
 
 export default async function RegionPage({ params }: Props) {
-  const region = getRegion((await params).region);
+  const { destination, region: regionSlug } = await params;
+  const region = await getRegion(destination, regionSlug);
   if (!region) notFound();
 
   const s = tripStats(region.trips);
   const copy = regionCopy(region);
-  const images = regionImages(region.slug);
-  const others = regions.filter((r) => r.slug !== region.slug);
+  const images = region.images;
+  // Other regions in the same destination
+  const others = (await getSiteData()).regions.filter(
+    (r) => r.destination.slug === region.destination.slug && r.slug !== region.slug,
+  );
 
   return (
     <>
@@ -54,7 +52,7 @@ export default async function RegionPage({ params }: Props) {
         heightClass="h-[60vh] min-h-[480px]"
         image={images.hero}
         alt={images.alt}
-        eyebrow="Nepal · Region"
+        eyebrow={`${region.destination.name} · Region`}
         title={`${region.name} Region`}
         intro={copy.description}
       >
@@ -77,8 +75,8 @@ export default async function RegionPage({ params }: Props) {
           </li>
           <li className="flex items-center gap-1">
             <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
-            <Link href={NEPAL_PATH} className="rounded hover:text-navy">
-              Nepal
+            <Link href={region.destination.href} className="rounded hover:text-navy">
+              {region.destination.name}
             </Link>
           </li>
           <li className="flex items-center gap-1">
@@ -107,6 +105,7 @@ export default async function RegionPage({ params }: Props) {
         </div>
       </section>
 
+      {others.length > 0 && (
       <section className="bg-glacier py-20" aria-labelledby="other-regions">
         <div className="container-page">
           <Reveal>
@@ -117,7 +116,7 @@ export default async function RegionPage({ params }: Props) {
           </Reveal>
           <ul className="mt-10 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
             {others.map((r) => {
-              const img = regionImages(r.slug);
+              const img = r.images;
               const rs = tripStats(r.trips);
               return (
                 <li key={r.slug}>
@@ -126,7 +125,7 @@ export default async function RegionPage({ params }: Props) {
                     description={`${rs.count} ${rs.count === 1 ? "trek" : "treks"} · ${daysRange(rs.minDays, rs.maxDays)}`}
                     image={img.card}
                     alt={img.alt}
-                    href={regionPath(r.name)}
+                    href={r.href}
                     aspect="aspect-[4/5]"
                     sizes="(min-width: 1024px) 22vw, 50vw"
                   />
@@ -136,6 +135,7 @@ export default async function RegionPage({ params }: Props) {
           </ul>
         </div>
       </section>
+      )}
     </>
   );
 }

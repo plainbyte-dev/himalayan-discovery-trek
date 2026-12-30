@@ -1,0 +1,279 @@
+{
+  "name": "Manaslu Round Trekking",
+  "status": "published",
+  "region": "manaslu",
+  "sortOrder": 130,
+  "durationDays": 16,
+  "difficulty": "Moderate",
+  "offerPrice": 1460,
+  "regularPrice": 1700,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 1700
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 1460
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 1445
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 1430
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 1415
+    }
+  ],
+  "maxAltitudeMeters": 5106,
+  "maxAltitudeFeet": 16751,
+  "maxAltitudeLocation": "Larkya La Pass",
+  "groupSize": "1-16",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star/deluxe hotel in Kathmandu; teahouses on trek",
+  "meals": "Breakfast in Kathmandu; all meals on trek; welcome & farewell dinners",
+  "transport": "Private vehicle",
+  "dailyWalking": "5-8 hrs",
+  "connectivity": "Wi-Fi at many teahouses; SIM coverage varies in remote areas.",
+  "overview": "Restricted-area circuit around Manaslu (8,163 m) crossing the Larkya La Pass.",
+  "highlights": [
+    "Views of Manaslu (8,163 m)",
+    "Gurung and Tibetan-influenced communities",
+    "Crossing Larkya La Pass",
+    "Pungyen Gompa and other monasteries",
+    "Quieter than Everest or Annapurna",
+    "Ancient trade routes"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Kathmandu",
+      "altitude": "1,320 m",
+      "altitudeMeters": 1320,
+      "description": "Airport pickup to Thamel hotel; welcome dinner.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Kathmandu sightseeing and trek preparation",
+      "description": "Tour Durbar Square, Pashupatinath and Boudhanath; trek briefing.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Drive to Machha Khola",
+      "altitude": "900 m",
+      "altitudeMeters": 900,
+      "duration": "~7 hrs",
+      "description": "Scenic drive to the trailhead at Machha Khola.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Trek to Jagat",
+      "altitude": "1,340 m",
+      "altitudeMeters": 1340,
+      "duration": "~6 hrs",
+      "description": "Along the Budhi Gandaki through forest and villages to Jagat.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Trek to Deng via Philim",
+      "altitude": "1,860 m",
+      "altitudeMeters": 1860,
+      "duration": "~6 hrs",
+      "description": "Via Philim, over suspension bridges and through forest to Deng.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Trek to Namrung",
+      "altitude": "2,900 m",
+      "altitudeMeters": 2900,
+      "duration": "~5 hrs",
+      "description": "Climb through villages with Manaslu views to Namrung.",
+      "photos": []
+    },
+    {
+      "day": 7,
+      "title": "Trek to Lo-Gaon",
+      "altitude": "3,180 m",
+      "altitudeMeters": 3180,
+      "duration": "~5 hrs",
+      "description": "Forest and terraces with Manaslu massif views to Lo-Gaon.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Trek to Sama-Gaon",
+      "altitude": "3,500 m",
+      "altitudeMeters": 3500,
+      "duration": "~6 hrs",
+      "description": "Gradual climb to Sama-Gaon, known for its monasteries.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Acclimatization day in Sama-Gaon",
+      "altitude": "3,500 m",
+      "altitudeMeters": 3500,
+      "description": "Rest day; optional Birendra Lake or Pungyen Gompa.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Trek to Samdo",
+      "altitude": "3,690 m",
+      "altitudeMeters": 3690,
+      "duration": "~5 hrs",
+      "description": "Toward the Tibetan border to Samdo's Tibetan-style houses.",
+      "photos": []
+    },
+    {
+      "day": 11,
+      "title": "Trek to Dharmasala / Larke Phedi",
+      "altitude": "4,450 m",
+      "altitudeMeters": 4450,
+      "duration": "~4 hrs",
+      "description": "Gradual ascent to Dharmasala, base for the pass.",
+      "photos": []
+    },
+    {
+      "day": 12,
+      "title": "Cross Larkya La (5,106 m) to Bhimthang",
+      "altitude": "3,590 m",
+      "altitudeMeters": 3590,
+      "duration": "~8 hrs",
+      "description": "Hardest day: cross Larkya La (5,106 m), descend to Bhimthang.",
+      "photos": []
+    },
+    {
+      "day": 13,
+      "title": "Trek to Gho",
+      "altitude": "2,535 m",
+      "altitudeMeters": 2535,
+      "duration": "~4 hrs",
+      "description": "Descend through forest to Gho.",
+      "photos": []
+    },
+    {
+      "day": 14,
+      "title": "Trek to Dharapani",
+      "altitude": "1,820 m",
+      "altitudeMeters": 1820,
+      "duration": "~5 hrs",
+      "description": "Descend to Dharapani, joining the Annapurna route.",
+      "photos": []
+    },
+    {
+      "day": 15,
+      "title": "Drive to Kathmandu; farewell dinner",
+      "duration": "~8 hrs",
+      "description": "Drive back to Kathmandu; farewell dinner.",
+      "photos": []
+    },
+    {
+      "day": 16,
+      "title": "Final departure",
+      "description": "Breakfast and transfer to Tribhuvan International Airport.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "Farewell dinner",
+    "Manaslu & Annapurna conservation permits; special Manaslu permit"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "Special Manaslu permit",
+    "Manaslu (MCAP) and Annapurna (ACAP) conservation permits",
+    "TIMS"
+  ],
+  "acclimatization": "Rest day at Sama-Gaon (Day 9) before Larkya La.",
+  "faqs": [
+    {
+      "question": "What is the Manaslu Round Trek?",
+      "answer": "A circuit around Manaslu (world's 8th-highest) in Gorkha District, usually 13-16 days."
+    },
+    {
+      "question": "What is the best time to trek in Manaslu?",
+      "answer": "Spring and autumn; winter snow and monsoon landslide risk."
+    },
+    {
+      "question": "What is the difficulty level of the trek?",
+      "answer": "Moderate to challenging, crossing Larkya La at 5,160 m (~16,930 ft)."
+    },
+    {
+      "question": "What permits do I need for the trek?",
+      "answer": "Special Manaslu permit (costlier) plus TIMS card, via a registered agency."
+    },
+    {
+      "question": "What should I pack for the trek?",
+      "answer": "Boots, layers, sleeping bag, waterproof jacket, sun protection, first-aid kit, refillable bottle."
+    },
+    {
+      "question": "Are there accommodations available along the trek?",
+      "answer": "Basic teahouses with food and beds; book ahead in peak season."
+    },
+    {
+      "question": "What kind of food can I expect on the trek?",
+      "answer": "Dal bhat, momo, thukpa; few Western options in remote areas."
+    },
+    {
+      "question": "Is it necessary to hire a guide for the trek?",
+      "answer": "Not required but strongly recommended; porters available."
+    },
+    {
+      "question": "What are the key highlights of the Manaslu Round Trek?",
+      "answer": "Manaslu views, Samagaon village, Larkya La, monasteries and wildlife."
+    }
+  ],
+  "heroImage": "/images/trips/manaslu-round-trekking/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/manaslu-round-trekking/photo-gallery-2.webp",
+      "alt": "Trekker with poles walking towards a long snow-covered ridge"
+    },
+    {
+      "image": "/images/trips/manaslu-round-trekking/photo-slide-4.jpg",
+      "alt": "Autumn forest and river valley below snow peaks"
+    },
+    {
+      "image": "/images/trips/manaslu-round-trekking/photo-slide-1.jpg",
+      "alt": "Wooden fence across golden pasture in front of white summits"
+    },
+    {
+      "image": "/images/trips/manaslu-round-trekking/photo-slide-3.jpg",
+      "alt": "Frozen lake in the shadow of a steep moraine"
+    }
+  ],
+  "cardImage": "/images/trips/manaslu-round-trekking/cardImage.jpg",
+  "imageAlt": "Turquoise glacial lake in a valley below snow-covered peaks",
+  "internalNotes": "Larkya La 5,106 vs 5,160 m; start Soti Khola (overview) vs Machha Khola (itinerary)."
+}
