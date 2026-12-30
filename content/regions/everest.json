@@ -1,0 +1,12 @@
+{
+  "name": "Everest",
+  "destination": "nepal",
+  "sortOrder": 10,
+  "headline": "Stand in the Shadow of Giants",
+  "description": "Experience the legendary beauty of Everest, home to the world's highest peak. Trek through breathtaking mountain landscapes, Sherpa villages, and rugged trails for an adventure that stays with you forever.",
+  "heroImage": "/images/regions/everest/heroImage.jpg",
+  "cardImage": "/images/regions/everest/cardImage.jpg",
+  "imageAlt": "Everest and Nuptse above the Khumbu icefall and glacier",
+  "featureImage": "/images/regions/everest/featureImage.jpg",
+  "featureImageAlt": "Trekker with a heavy pack looking up at Everest emerging from the clouds"
+}

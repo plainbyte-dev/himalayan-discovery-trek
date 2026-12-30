@@ -1,0 +1,12 @@
+{
+  "name": "Manaslu",
+  "destination": "nepal",
+  "sortOrder": 50,
+  "headline": "Into the Untouched Himalayas",
+  "description": "Journey into the remote beauty of Manaslu, where dramatic mountain peaks, hidden villages, and ancient Himalayan traditions await. Discover a quieter side of Nepal, filled with raw wilderness and unforgettable adventures.",
+  "heroImage": "/images/regions/manaslu/heroImage.jpg",
+  "cardImage": "/images/regions/manaslu/cardImage.jpg",
+  "imageAlt": "Rocky glacial moraine stretching toward a line of snow-covered peaks",
+  "featureImage": "/images/regions/manaslu/featureImage.jpg",
+  "featureImageAlt": "Hooded hiker crossing misty grassland below a dark, snow-dusted peak"
+}

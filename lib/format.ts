@@ -1,5 +1,5 @@
 // Pure helpers with no data import, safe to use in client components
-// without bundling data/himalayan-trips.json into the browser.
+// without bundling the CMS content (lib/content.ts) into the browser.
 
 export const slugify = (s: string) =>
   s
@@ -7,10 +7,11 @@ export const slugify = (s: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-export const NEPAL_PATH = "/destinations/nepal";
-/** In-page anchor of the "All treks" grid on the Nepal page */
-export const ALL_TREKS_PATH = `${NEPAL_PATH}#all-treks`;
-export const regionPath = (region: string) => `${NEPAL_PATH}/${slugify(region)}`;
+export const destinationPath = (destinationSlug: string) => `/destinations/${destinationSlug}`;
+/** In-page anchor of the "All treks" grid on a destination page */
+export const allTreksPath = (destinationSlug: string) => `${destinationPath(destinationSlug)}#all-treks`;
+export const regionPath = (destinationSlug: string, regionSlug: string) =>
+  `${destinationPath(destinationSlug)}/${regionSlug}`;
 export const tripPath = (trip: { id: string }) => `/trips/${trip.id}`;
 
 const usd = new Intl.NumberFormat("en-US", {

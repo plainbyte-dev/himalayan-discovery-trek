@@ -1,0 +1,248 @@
+{
+  "name": "Langtang Valley and Gosaikunda Trek",
+  "status": "published",
+  "region": "langtang",
+  "sortOrder": 90,
+  "durationDays": 14,
+  "difficulty": "Moderate",
+  "offerPrice": 1185,
+  "regularPrice": 1295,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 1295
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 1185
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 1170
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 1155
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 1140
+    }
+  ],
+  "maxAltitudeMeters": 4380,
+  "maxAltitudeFeet": 14370,
+  "maxAltitudeLocation": "Gosaikunda area",
+  "groupSize": "1-16",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star/deluxe hotel in Kathmandu; teahouses on trek",
+  "meals": "All meals on trek; welcome or farewell dinner",
+  "transport": "Private vehicle",
+  "overview": "Langtang Valley to Kyanjin Gompa, then over to the sacred Gosaikunda lakes, with Tamang culture.",
+  "highlights": [
+    "Langtang Valley scenery",
+    "Kyanjin Gompa with Langtang Lirung views",
+    "Sacred Gosaikunda lakes",
+    "Tamang and Sherpa culture",
+    "Subtropical forest to high meadows",
+    "Local teahouse food"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Kathmandu",
+      "description": "Airport pickup to Thamel hotel; evening briefing with guide and group.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Kathmandu sightseeing",
+      "description": "Visit Durbar Square, Swayambhunath and Boudhanath; prepare for trek.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Drive Kathmandu to Syabrubesi",
+      "duration": "7-8 hrs drive",
+      "description": "Scenic drive to Syabrubesi, gateway to the Langtang region.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Syabrubesi to Lama Hotel",
+      "duration": "6-7 hrs",
+      "description": "Rhododendron and bamboo forest beside the Langtang River to Lama Hotel.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Lama Hotel to Langtang",
+      "duration": "5-6 hrs",
+      "description": "Steady climb with Langtang Lirung views to Langtang village.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Langtang to Kyanjin Gompa",
+      "duration": "3-4 hrs",
+      "description": "Over alpine meadows to the monastery at Kyanjin Gompa.",
+      "photos": [
+        {
+          "image": "/images/trips/langtang-valley-and-gosaikunda-trek/photo-slide-3.jpg",
+          "alt": "Lodges of Kyanjin Gompa below the snowy Langtang peaks"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Excursion day at Kyanjin Gompa (optional Kyanjin Ri)",
+      "altitude": "4,773 m (Kyanjin Ri)",
+      "altitudeMeters": 4773,
+      "description": "Acclimatization; optional Kyanjin Ri or glacier hike; local culture.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Kyanjin Gompa to Lama Hotel",
+      "duration": "6-7 hrs",
+      "description": "Descend back down the valley to Lama Hotel.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Lama Hotel to Thulo Syabru",
+      "duration": "5-6 hrs",
+      "description": "Climb through forest and terraces to Thulo Syabru.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Thulo Syabru to Cholang Pati",
+      "duration": "6-7 hrs",
+      "description": "Forest ascent to quiet Cholang Pati with peak views.",
+      "photos": []
+    },
+    {
+      "day": 11,
+      "title": "Cholang Pati to Gosaikunda",
+      "duration": "6-7 hrs",
+      "description": "Gradual rocky climb to the sacred Gosaikunda lakes.",
+      "photos": [
+        {
+          "image": "/images/trips/langtang-valley-and-gosaikunda-trek/photo-slide-1.jpg",
+          "alt": "Prayer flags above the dark blue water of a mountain lake"
+        },
+        {
+          "image": "/images/trips/langtang-valley-and-gosaikunda-trek/photo-slide-2.jpg",
+          "alt": "Jagged peaks reflected in a still alpine lake"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "title": "Gosaikunda to Dhunche",
+      "duration": "6-7 hrs",
+      "description": "Descend through forest and villages to Dhunche.",
+      "photos": []
+    },
+    {
+      "day": 13,
+      "title": "Drive Dhunche to Kathmandu",
+      "duration": "6-7 hrs drive",
+      "description": "Drive back to Kathmandu; farewell dinner.",
+      "photos": []
+    },
+    {
+      "day": 14,
+      "title": "Final departure",
+      "description": "Breakfast, free time, airport transfer.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "Welcome or farewell dinner",
+    "Private vehicle transport"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "Langtang National Park permit",
+    "TIMS card"
+  ],
+  "acclimatization": "Acclimatization day at Kyanjin Gompa (Day 7); descend if severe symptoms.",
+  "faqs": [
+    {
+      "question": "What is the Langtang Valley and Gosaikunda Trek?",
+      "answer": "A Langtang National Park trek through the valley to the Gosaikunda Lakes and Tamang/Sherpa villages; 10-15 days."
+    },
+    {
+      "question": "When is the best time to trek?",
+      "answer": "Spring (Mar-May) and autumn (Sep-Nov); winter is snowy and monsoon makes trails muddy."
+    },
+    {
+      "question": "What level of fitness is required?",
+      "answer": "Moderate to challenging; build endurance with hiking, cardio and strength training."
+    },
+    {
+      "question": "How do I reach the starting point of the trek?",
+      "answer": "Drive Kathmandu-Syabrubesi, about 7-8 hours."
+    },
+    {
+      "question": "What permits do I need?",
+      "answer": "Langtang National Park permit and TIMS card, from Kathmandu or via an agency."
+    },
+    {
+      "question": "What kind of accommodations can I expect?",
+      "answer": "Teahouses with mostly shared rooms and communal dining; basic but comfortable."
+    },
+    {
+      "question": "How do I manage altitude sickness?",
+      "answer": "Ascend gradually, hydrate, watch symptoms, descend and tell your guide if severe."
+    },
+    {
+      "question": "Is it necessary to hire a guide?",
+      "answer": "Not required but strongly recommended for safety, navigation, permits and culture."
+    },
+    {
+      "question": "What should I pack for the trek?",
+      "answer": "Boots, warm layers, sleeping bag, backpack, poles, first-aid kit, purification tablets, sunscreen."
+    }
+  ],
+  "heroImage": "/images/trips/langtang-valley-and-gosaikunda-trek/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/langtang-valley-and-gosaikunda-trek/photo-slide-3.jpg",
+      "alt": "Lodges of Kyanjin Gompa below the snowy Langtang peaks"
+    },
+    {
+      "image": "/images/trips/langtang-valley-and-gosaikunda-trek/photo-slide-1.jpg",
+      "alt": "Prayer flags above the dark blue water of a mountain lake"
+    },
+    {
+      "image": "/images/trips/langtang-valley-and-gosaikunda-trek/photo-slide-2.jpg",
+      "alt": "Jagged peaks reflected in a still alpine lake"
+    }
+  ],
+  "cardImage": "/images/trips/langtang-valley-and-gosaikunda-trek/cardImage.jpg",
+  "imageAlt": "Stone teahouses on a green meadow below snow-capped mountains",
+  "internalNotes": "Listed max 4,380 m is lower than Kyanjin Ri (4,773 m) and other heights quoted."
+}

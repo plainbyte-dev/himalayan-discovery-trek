@@ -1,0 +1,328 @@
+{
+  "name": "Everest Base Camp with Jiri",
+  "status": "published",
+  "region": "everest",
+  "sortOrder": 20,
+  "durationDays": 21,
+  "difficulty": "Moderate",
+  "offerPrice": 1780,
+  "regularPrice": 1900,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 1900
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 1780
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 1760
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 1740
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 1720
+    }
+  ],
+  "maxAltitudeMeters": 5545,
+  "maxAltitudeFeet": 18192,
+  "maxAltitudeLocation": "Kala Patthar",
+  "groupSize": "1+",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star hotel in Kathmandu (3 nights); teahouses on trek",
+  "meals": "All meals on trek; farewell dinner",
+  "transport": "Drive to Jiri/Bhandar; Lukla-Kathmandu flight; private vehicle",
+  "connectivity": "Paid Wi-Fi at some teahouses; patchy SIM coverage.",
+  "overview": "Quieter, historic route to EBC starting by road at Jiri, with a gradual ascent through Sherpa villages.",
+  "highlights": [
+    "Scenic start through valleys and villages from Jiri",
+    "Sherpa culture in Namche Bazaar and Tengboche",
+    "Views of Everest, Lhotse and Nuptse",
+    "Reaching Everest Base Camp",
+    "Fewer crowds on the classic pioneers' route"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrive in Kathmandu",
+      "altitude": "1,300 m",
+      "altitudeMeters": 1300,
+      "description": "Airport pickup, Thamel hotel, welcome dinner and team briefing.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Kathmandu sightseeing and trek preparation",
+      "description": "Tour Swayambhunath, Boudhanath and Pashupatinath; afternoon gear and plan review.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Drive Kathmandu to Bhandar via Jiri",
+      "duration": "7-8 hrs drive",
+      "description": "Long scenic drive via Jiri to Bhandar; overnight in a lodge.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Bhandar to Sete",
+      "altitude": "2,575 m",
+      "altitudeMeters": 2575,
+      "duration": "6-7 hrs",
+      "description": "First trekking day on winding trails through forest and terraced fields.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Sete to Junbesi",
+      "altitude": "2,670 m",
+      "altitudeMeters": 2670,
+      "duration": "6-7 hrs",
+      "description": "Up-and-down trail with mountain views to a Sherpa village with a monastery.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Junbesi to Nunthala",
+      "altitude": "2,220 m",
+      "altitudeMeters": 2220,
+      "duration": "6 hrs",
+      "description": "Through forest and villages to a quiet overnight stop.",
+      "photos": []
+    },
+    {
+      "day": 7,
+      "title": "Nunthala to Bupsa",
+      "altitude": "2,360 m",
+      "altitudeMeters": 2360,
+      "duration": "5-6 hrs",
+      "description": "Descend through forest, crossing several rivers.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Bupsa to Surke",
+      "altitude": "2,290 m",
+      "altitudeMeters": 2290,
+      "duration": "5-6 hrs",
+      "description": "Forest trails with views of the Dudh Koshi River.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Surke to Phakding",
+      "altitude": "2,652 m",
+      "altitudeMeters": 2652,
+      "duration": "4-5 hrs",
+      "description": "Gentle riverside walk to Phakding, helping acclimatization.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Phakding to Namche Bazaar",
+      "altitude": "3,440 m",
+      "altitudeMeters": 3440,
+      "duration": "5-6 hrs",
+      "description": "Big climb via pine forest and suspension bridges to the Sherpa capital.",
+      "photos": [
+        {
+          "image": "/images/trips/everest-base-camp-with-jiri/photo-gallery-2.webp",
+          "alt": "Colourful roofs of Namche Bazaar below a snowy peak"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "title": "Namche Bazaar rest day",
+      "altitude": "3,440 m",
+      "altitudeMeters": 3440,
+      "description": "Rest and acclimatize; optional Sherpa Culture Museum or Everest View viewpoint.",
+      "photos": []
+    },
+    {
+      "day": 12,
+      "title": "Namche Bazaar to Tengboche",
+      "altitude": "3,860 m",
+      "altitudeMeters": 3860,
+      "duration": "5-6 hrs",
+      "description": "Forest trail to Tengboche Monastery with Ama Dablam views.",
+      "photos": []
+    },
+    {
+      "day": 13,
+      "title": "Tengboche to Dingboche",
+      "altitude": "4,360 m",
+      "altitudeMeters": 4360,
+      "duration": "5-6 hrs",
+      "description": "Increasingly rugged terrain up to Dingboche.",
+      "photos": []
+    },
+    {
+      "day": 14,
+      "title": "Dingboche to Dughla",
+      "altitude": "4,620 m",
+      "altitudeMeters": 4620,
+      "duration": "3-4 hrs",
+      "description": "Short day toward the Khumbu Glacier, past climbers' memorials.",
+      "photos": []
+    },
+    {
+      "day": 15,
+      "title": "Dughla to Lobuche",
+      "altitude": "4,910 m",
+      "altitudeMeters": 4910,
+      "duration": "3-4 hrs",
+      "description": "Rocky terrain with views of Nuptse and other peaks.",
+      "photos": []
+    },
+    {
+      "day": 16,
+      "title": "Lobuche to Gorak Shep; Kala Patthar or EBC",
+      "altitude": "5,140 m (Gorak Shep)",
+      "altitudeMeters": 5140,
+      "duration": "2-3 hrs to Gorak Shep",
+      "description": "Reach Gorak Shep, then hike to Kala Patthar or Everest Base Camp and back.",
+      "photos": []
+    },
+    {
+      "day": 17,
+      "title": "Gorak Shep to Kala Patthar/Base Camp, descend to Pheriche",
+      "altitude": "4,240 m (Pheriche)",
+      "altitudeMeters": 4240,
+      "duration": "8-9 hrs",
+      "description": "Dawn visit to Kala Patthar or Base Camp, then long descent to Pheriche.",
+      "photos": []
+    },
+    {
+      "day": 18,
+      "title": "Pheriche via Pangboche & Tengboche to Namche",
+      "altitude": "3,440 m",
+      "altitudeMeters": 3440,
+      "duration": "6-7 hrs",
+      "description": "Retrace the route via Pangboche and Tengboche to Namche.",
+      "photos": []
+    },
+    {
+      "day": 19,
+      "title": "Namche Bazaar to Lukla",
+      "altitude": "2,800 m",
+      "altitudeMeters": 2800,
+      "duration": "6 hrs",
+      "description": "Walk back to Lukla to finish the trek.",
+      "photos": []
+    },
+    {
+      "day": 20,
+      "title": "Fly Lukla to Kathmandu",
+      "description": "Early scenic flight to Kathmandu; free time to shop or relax.",
+      "photos": []
+    },
+    {
+      "day": 21,
+      "title": "Departure",
+      "description": "Free morning, then airport transfer.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "Farewell dinner",
+    "Private vehicle transport",
+    "Lukla-Kathmandu flight"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "TIMS card",
+    "Sagarmatha National Park permit"
+  ],
+  "acclimatization": "Long, gradual Jiri approach helps; rest day in Namche (Day 11); altitude medication on kit list.",
+  "faqs": [
+    {
+      "question": "What is the Everest Base Camp Trek via Jiri?",
+      "answer": "An alternative route starting at Jiri (~190 km east of Kathmandu) with a gentler climb through the Solu region."
+    },
+    {
+      "question": "Why choose the Jiri route?",
+      "answer": "Fewer crowds than the Lukla route, traditional villages, green hills and more cultural immersion."
+    },
+    {
+      "question": "How long does the trek take?",
+      "answer": "About 16-20 days depending on itinerary and pace."
+    },
+    {
+      "question": "What is the best time to trek via Jiri?",
+      "answer": "Spring (Mar-May) and autumn (Sep-Nov) for stable weather and clear views."
+    },
+    {
+      "question": "What level of fitness is required?",
+      "answer": "Moderate; long days and steep sections, so hiking and cardio training are advised."
+    },
+    {
+      "question": "What kind of accommodation can I expect?",
+      "answer": "Basic teahouses with shared rooms and warm meals."
+    },
+    {
+      "question": "Do I need a guide and porter?",
+      "answer": "Possible without, but strongly recommended for safety and convenience."
+    },
+    {
+      "question": "What permits do I need?",
+      "answer": "TIMS card and Sagarmatha National Park permit; the company helps arrange them."
+    },
+    {
+      "question": "How can I stay connected?",
+      "answer": "Paid Wi-Fi at some teahouses; local SIM gives patchy service in lower areas."
+    },
+    {
+      "question": "What is the cost of the trek?",
+      "answer": "Varies by itinerary; covers lodging, meals, guide/porter, permits and transport. US$1,780 pp for 2-4 people."
+    }
+  ],
+  "heroImage": "/images/trips/everest-base-camp-with-jiri/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/everest-base-camp-with-jiri/photo-gallery-2.webp",
+      "alt": "Colourful roofs of Namche Bazaar below a snowy peak"
+    },
+    {
+      "image": "/images/trips/everest-base-camp-with-jiri/photo-slide-4.jpg",
+      "alt": "Everest glowing gold in the evening light"
+    },
+    {
+      "image": "/images/trips/everest-base-camp-with-jiri/photo-slide-1.jpg",
+      "alt": "Prayer flags strung across a rocky ridge, in black and white"
+    },
+    {
+      "image": "/images/trips/everest-base-camp-with-jiri/photo-slide-3.jpg",
+      "alt": "Trekkers looking over a glacier valley ringed by peaks"
+    }
+  ],
+  "cardImage": "/images/trips/everest-base-camp-with-jiri/cardImage.jpg",
+  "imageAlt": "Everest and Nuptse rising above the Khumbu Glacier under a deep blue sky",
+  "internalNotes": "Max altitude given as 5,545 / 5,550 / 5,643 m; trek length differs between sections."
+}

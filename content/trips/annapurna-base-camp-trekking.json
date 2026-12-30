@@ -1,0 +1,244 @@
+{
+  "name": "Annapurna Base Camp Trekking",
+  "status": "published",
+  "region": "annapurna",
+  "sortOrder": 50,
+  "durationDays": 13,
+  "difficulty": "Moderate",
+  "offerPrice": 895,
+  "regularPrice": 999,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 999
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 895
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 875
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 860
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 845
+    }
+  ],
+  "maxAltitudeMeters": 4130,
+  "maxAltitudeFeet": 13549,
+  "maxAltitudeLocation": "Annapurna Base Camp",
+  "groupSize": "1-16",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star Kathmandu, 2/3-star Pokhara; teahouses on trek",
+  "meals": "All meals on trek; farewell dinner",
+  "transport": "Tourist bus Kathmandu-Pokhara; private vehicle",
+  "connectivity": "Wi-Fi at most teahouses; mobile reliable in larger villages, sporadic higher up.",
+  "overview": "Trek through Gurung villages and rhododendron forest to the Annapurna Sanctuary at 4,130 m.",
+  "highlights": [
+    "Views of Annapurna I and Machapuchare",
+    "Traditional Gurung villages",
+    "Rhododendron forests, terraces and alpine meadows",
+    "Sunrise at Annapurna Base Camp",
+    "Jhinu Danda hot springs",
+    "Birdlife and wildlife"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Kathmandu arrival",
+      "altitude": "1,300 m",
+      "altitudeMeters": 1300,
+      "description": "Airport pickup to hotel; free afternoon; evening trek briefing.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Kathmandu sightseeing",
+      "description": "Visit Swayambhunath, Durbar Square, Pashupatinath and Boudhanath.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Drive to Pokhara",
+      "duration": "6-8 hrs",
+      "description": "Tourist bus to Pokhara; explore Phewa Lake and lakeside.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Pokhara to Nayapul, trek to Ghandruk",
+      "altitude": "1,940 m",
+      "altitudeMeters": 1940,
+      "duration": "5-6 hrs",
+      "description": "Drive to Nayapul, then hike through forest and terraces to Gurung village Ghandruk.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Ghandruk to Chomrong",
+      "altitude": "2,170 m",
+      "altitudeMeters": 2170,
+      "duration": "~5 hrs",
+      "description": "Descend through terraces, then climb through forest to Chomrong.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Chomrong to Dovan",
+      "altitude": "2,600 m",
+      "altitudeMeters": 2600,
+      "duration": "~6 hrs",
+      "description": "Drop to Chomrong Khola, then steep climb through rhododendron forest.",
+      "photos": []
+    },
+    {
+      "day": 7,
+      "title": "Dovan to Deurali",
+      "altitude": "3,230 m",
+      "altitudeMeters": 3230,
+      "duration": "~4 hrs",
+      "description": "Riverside walk into alpine terrain; afternoon rest to acclimatize.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Deurali to Annapurna Base Camp",
+      "altitude": "4,130 m",
+      "altitudeMeters": 4130,
+      "duration": "6-7 hrs",
+      "description": "Highlight day: trek to base camp and overnight among the Annapurna peaks.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "ABC to Bamboo",
+      "altitude": "2,310 m",
+      "altitudeMeters": 2310,
+      "duration": "~6 hrs",
+      "description": "Descend the same route, seeing the scenery from new angles.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Bamboo to Jhinu Danda (hot springs)",
+      "altitude": "1,780 m",
+      "altitudeMeters": 1780,
+      "duration": "~6 hrs",
+      "description": "Walk to Jhinu Danda and relax in the hot springs.",
+      "photos": []
+    },
+    {
+      "day": 11,
+      "title": "Jhinu Danda to Nayapul, drive to Pokhara",
+      "duration": "~6 hrs + 1 hr drive",
+      "description": "Hike to Nayapul, drive to Pokhara, farewell dinner with the team.",
+      "photos": []
+    },
+    {
+      "day": 12,
+      "title": "Drive to Kathmandu",
+      "duration": "6-8 hrs",
+      "description": "Bus back to Kathmandu; free evening.",
+      "photos": []
+    },
+    {
+      "day": 13,
+      "title": "Final departure",
+      "description": "Breakfast, free time, airport transfer.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "2 nights Pokhara hotel",
+    "Farewell dinner",
+    "Kathmandu-Pokhara tourist bus"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "ACAP",
+    "TIMS card"
+  ],
+  "acclimatization": "Afternoon rest at Deurali (3,230 m) before ABC; hydrate; carry altitude medication.",
+  "faqs": [
+    {
+      "question": "What is the Annapurna Base Camp Trek?",
+      "answer": "A popular route to the base of Annapurna with views of Annapurna I, Annapurna South and Machapuchare; usually 10-14 days."
+    },
+    {
+      "question": "What is the best time to trek to Annapurna Base Camp?",
+      "answer": "Mar-May (rhododendrons) and Sep-Nov (clear air)."
+    },
+    {
+      "question": "Do I need a permit to trek to Annapurna Base Camp?",
+      "answer": "Yes: ACAP and TIMS card, from Pokhara or Kathmandu."
+    },
+    {
+      "question": "What is the level of difficulty for the Annapurna Base Camp Trek?",
+      "answer": "Moderate to challenging; base camp ~4,130 m (13,550 ft) with long, steep days."
+    },
+    {
+      "question": "What kind of accommodation can I expect?",
+      "answer": "Teahouses with beds, meals and shared bathrooms; more basic higher up."
+    },
+    {
+      "question": "What should I pack for the trek?",
+      "answer": "Warm sleeping bag, boots, layers, waterproof jacket, poles, first-aid kit, snacks, bottle, purification tablets."
+    },
+    {
+      "question": "Is it safe to trek to Annapurna Base Camp?",
+      "answer": "Generally safe; altitude sickness is the main risk, managed by acclimatization and a guide."
+    },
+    {
+      "question": "Can I trek solo, or do I need a guide?",
+      "answer": "Solo is possible; a guide is strongly recommended for first-timers."
+    },
+    {
+      "question": "How physically fit do I need to be?",
+      "answer": "Moderate fitness; cardio, leg strength and hill training beforehand."
+    },
+    {
+      "question": "What kind of food can I expect during the trek?",
+      "answer": "Dal bhat, noodle soup, curries, some Western dishes; teahouses can meet dietary needs if told in advance."
+    }
+  ],
+  "heroImage": "/images/trips/annapurna-base-camp-trekking/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/annapurna-base-camp-trekking/photo-gallery-1.webp",
+      "alt": "Golden grass slope below the snow-dusted peaks around Annapurna Base Camp"
+    },
+    {
+      "image": "/images/trips/annapurna-base-camp-trekking/photo-slide-1.jpg",
+      "alt": "Two trekkers resting beside a snowy stretch of trail"
+    }
+  ],
+  "cardImage": "/images/trips/annapurna-base-camp-trekking/cardImage.jpg",
+  "imageAlt": "Snow-covered peak above a rocky valley with golden grass slopes in the Annapurna Sanctuary",
+  "internalNotes": "ABC height 13,549 vs 13,546 ft; Pokhara hotel 3-star vs 2-star."
+}

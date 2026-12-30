@@ -1,0 +1,292 @@
+{
+  "name": "Annapurna Circuit Trekking",
+  "status": "published",
+  "region": "annapurna",
+  "sortOrder": 60,
+  "durationDays": 17,
+  "difficulty": "Moderate",
+  "offerPrice": 950,
+  "regularPrice": 1040,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 1040
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 950
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 935
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 920
+    },
+    {
+      "pax": "16-20"
+    }
+  ],
+  "maxAltitudeMeters": 5416,
+  "maxAltitudeFeet": 17769,
+  "maxAltitudeLocation": "Thorong La Pass",
+  "groupSize": "1-16",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "Deluxe/3-star hotel in Kathmandu & Pokhara; teahouses on trek",
+  "meals": "Breakfast in Kathmandu & Pokhara; all meals on trek",
+  "transport": "All ground transport per itinerary",
+  "distance": "160-230 km",
+  "overview": "Classic circuit around the Annapurna massif over Thorong La, from subtropical forest to high desert, ending via Poon Hill.",
+  "highlights": [
+    "Scenery from subtropical forest to high desert",
+    "Gurung and Thakali villages",
+    "Crossing Thorong La Pass (5,416 m)",
+    "Tatopani hot springs",
+    "Poon Hill sunrise",
+    "Sunset over Annapurna and Dhaulagiri"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Kathmandu",
+      "altitude": "1,300 m",
+      "altitudeMeters": 1300,
+      "description": "Airport transfer to hotel, rest, Nepali dinner.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Kathmandu sightseeing and trek preparation",
+      "description": "Tour Swayambhunath and Durbar Square; trek briefing and gear check.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Drive to Syange/Jagat",
+      "altitude": "1,100 m",
+      "altitudeMeters": 1100,
+      "duration": "8-10 hrs drive",
+      "description": "Long drive along the Marsyangdi River to the trailhead lodge.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Trek to Dharapani",
+      "altitude": "1,960 m",
+      "altitudeMeters": 1960,
+      "duration": "7-8 hrs",
+      "description": "Through forests and Gurung villages to Dharapani.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Trek to Chame",
+      "altitude": "2,710 m",
+      "altitudeMeters": 2710,
+      "duration": "5-6 hrs",
+      "description": "Cross suspension bridges to Chame; hot springs in the district centre.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Trek to Pisang",
+      "altitude": "3,300 m",
+      "altitudeMeters": 3300,
+      "duration": "5-6 hrs",
+      "description": "Annapurna views on the way to Pisang; explore the village.",
+      "photos": []
+    },
+    {
+      "day": 7,
+      "title": "Upper Pisang to Manang",
+      "altitude": "3,500 m",
+      "altitudeMeters": 3500,
+      "duration": "6-7 hrs",
+      "description": "Via Upper Pisang to the lively town of Manang.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Manang rest day",
+      "altitude": "3,500 m",
+      "altitudeMeters": 3500,
+      "description": "Rest and acclimatize; optional short walks and shopping.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Manang to Yak Kharka",
+      "altitude": "4,110 m",
+      "altitudeMeters": 4110,
+      "duration": "3-4 hrs",
+      "description": "Past yaks and horses to the quiet settlement of Yak Kharka.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Yak Kharka to Thorong Phedi",
+      "altitude": "4,600 m",
+      "altitudeMeters": 4600,
+      "duration": "3-4 hrs",
+      "description": "Rougher terrain up to Thorong Phedi; prepare for the pass.",
+      "photos": []
+    },
+    {
+      "day": 11,
+      "title": "Thorong Phedi over Thorong La (5,416 m) to Muktinath",
+      "altitude": "3,800 m",
+      "altitudeMeters": 3800,
+      "duration": "7-8 hrs",
+      "description": "Early start over Thorong La (5,416 m), descend to sacred Muktinath.",
+      "photos": [
+        {
+          "image": "/images/trips/annapurna-circuit-trekking/photo-slide-3.jpg",
+          "alt": "Trekking group among prayer flags at the Thorong La pass sign"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "title": "Drive Muktinath to Tatopani",
+      "altitude": "1,200 m",
+      "altitudeMeters": 1200,
+      "duration": "6-8 hrs drive",
+      "description": "Drive down to Tatopani and soak in the hot springs.",
+      "photos": []
+    },
+    {
+      "day": 13,
+      "title": "Tatopani to Ghorepani",
+      "altitude": "2,850 m",
+      "altitudeMeters": 2850,
+      "duration": "7-8 hrs",
+      "description": "Through forests and villages up to Ghorepani.",
+      "photos": []
+    },
+    {
+      "day": 14,
+      "title": "Ghorepani (Poon Hill sunrise) to Tadapani",
+      "altitude": "2,710 m",
+      "altitudeMeters": 2710,
+      "duration": "6-7 hrs",
+      "description": "Sunrise at Poon Hill, then rhododendron forest to Tadapani.",
+      "photos": []
+    },
+    {
+      "day": 15,
+      "title": "Tadapani to Ghandruk, Nayapul, drive to Pokhara",
+      "altitude": "850 m",
+      "altitudeMeters": 850,
+      "duration": "6-7 hrs + 1 hr drive",
+      "description": "Trek via Ghandruk to Nayapul, drive to Pokhara.",
+      "photos": []
+    },
+    {
+      "day": 16,
+      "title": "Drive Pokhara to Kathmandu",
+      "duration": "6 hrs",
+      "description": "Drive back to Kathmandu; farewell dinner.",
+      "photos": []
+    },
+    {
+      "day": 17,
+      "title": "Final departure",
+      "description": "Breakfast and airport transfer.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "ACAP",
+    "TIMS card"
+  ],
+  "acclimatization": "Rest day in Manang (3,500 m) before Thorong La (5,416 m).",
+  "faqs": [
+    {
+      "question": "What is the Annapurna Circuit Trek?",
+      "answer": "A loop around the Annapurna massif, ~160-230 km depending on route, usually 12-21 days."
+    },
+    {
+      "question": "Do I need a permit for the Annapurna Circuit Trek?",
+      "answer": "Yes: ACAP and TIMS card, from Pokhara or Kathmandu."
+    },
+    {
+      "question": "What is the level of difficulty of the Annapurna Circuit Trek?",
+      "answer": "Moderate to challenging, peaking at Thorong La 5,416 m (17,769 ft); acclimatization essential."
+    },
+    {
+      "question": "When is the best time to trek the Annapurna Circuit?",
+      "answer": "Spring (Mar-May) and autumn (Sep-Nov)."
+    },
+    {
+      "question": "What kind of accommodation is available along the trek?",
+      "answer": "Teahouses with bedding, meals and shared bathrooms; simpler in remote areas."
+    },
+    {
+      "question": "What should I pack for the trek?",
+      "answer": "Warm sleeping bag, boots, layers, waterproof jacket, poles, first-aid kit, bottle and purification tablets."
+    },
+    {
+      "question": "Is it safe to trek the Annapurna Circuit?",
+      "answer": "Generally safe; altitude sickness is the main risk and a guide helps with emergencies."
+    },
+    {
+      "question": "Can I trek solo, or should I hire a guide?",
+      "answer": "Solo is allowed; a guide is strongly recommended for first-timers."
+    },
+    {
+      "question": "How fit do I need to be for the trek?",
+      "answer": "Reasonable fitness; build up with cardio, leg strength and hill walking for months beforehand."
+    },
+    {
+      "question": "What type of food can I expect during the trek?",
+      "answer": "Dal bhat, noodle soup, curries and snacks; tell your guide about dietary needs."
+    }
+  ],
+  "heroImage": "/images/trips/annapurna-circuit-trekking/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/annapurna-circuit-trekking/photo-slide-1.jpg",
+      "alt": "Stone shrine with a prayer flag in front of a broad snow-covered ridge"
+    },
+    {
+      "image": "/images/trips/annapurna-circuit-trekking/photo-slide-2.jpg",
+      "alt": "White yak with her calf on a frosty hillside"
+    },
+    {
+      "image": "/images/trips/annapurna-circuit-trekking/photo-slide-4.jpg",
+      "alt": "Green valley floor below a snow-capped mountain"
+    },
+    {
+      "image": "/images/trips/annapurna-circuit-trekking/photo-slide-3.jpg",
+      "alt": "Trekking group among prayer flags at the Thorong La pass sign"
+    }
+  ],
+  "cardImage": "/images/trips/annapurna-circuit-trekking/cardImage.jpg",
+  "imageAlt": "Huge snow-covered massif framed by pine forest and a steep rocky ridge",
+  "internalNotes": "Hotel 'deluxe' vs '3-star'; duration ranges 12-21 days in text; no 16-20 pax price tier."
+}

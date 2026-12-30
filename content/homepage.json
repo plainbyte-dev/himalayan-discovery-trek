@@ -1,0 +1,24 @@
+{
+  "heroEyebrow": "Himalayan Discovery Trek",
+  "heroTitle": "Discover the",
+  "heroHighlight": "Himalayas",
+  "heroIntro": "Life-changing journeys through towering mountains, living culture and true adventure, guided by people who call these trails home.",
+  "heroButton": "Explore Destinations",
+  "popularEyebrow": "Popular Destination",
+  "popularTitle": "Journey Worth Taking",
+  "popularTrips": [],
+  "journeyEyebrow": "The Journey",
+  "journeyTitle": "Every Trail\nhas a story.",
+  "journeyText": "From ancient villages to towering peaks, each journey in Nepal is more than a trip. It's a deeper connection to nature, people and a way of life.",
+  "featuredEyebrow": "Featured Treks",
+  "featuredRegions": [
+    "annapurna",
+    "manaslu",
+    "everest"
+  ],
+  "featuredTrip": "everest-base-camp-trek",
+  "ctaEyebrow": "Plan your Journey",
+  "ctaTitle": "Your Himalayan Journey Starts Here.",
+  "ctaText": "Get in touch with our team and let's plan your perfect adventure in Nepal.",
+  "ctaButton": "Plan Your Trip"
+}

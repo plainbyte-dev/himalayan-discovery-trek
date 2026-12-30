@@ -12,7 +12,7 @@ const config: Config = {
         saffron: { DEFAULT: "#E9A23B", hover: "#D48E28", text: "#A05A12" },
         "flag-red": "#C8553D",
         glacier: { DEFAULT: "#E6F0F4", 300: "#9CC3D5" },
-        snow: "#FAF7F2",
+        snow: "#FFFFFF", // page background
         ink: "#1E293B",
         slate: "#475569",
         muted: "#64748B",

@@ -1,11 +1,5 @@
-import raw from "@/data/himalayan-trips.json";
-import { slugify } from "@/lib/format";
-
+// Content types and pure helpers. The data itself is loaded from the CMS files by lib/content.ts.
 export * from "@/lib/format";
-
-// ---------------------------------------------------------------------------
-// Types for data/himalayan-trips.json (the single source of trip content)
-// ---------------------------------------------------------------------------
 
 export type GroupTier = { pax: string; pricePerPerson: number | null };
 
@@ -25,16 +19,25 @@ export type ItineraryDay = {
   altitudeMeters: number | null;
   duration: string | null;
   description: string;
+  photos: GalleryPhoto[];
 };
 
+export type GalleryPhoto = { src: string; alt: string };
+
 export type Faq = { question: string; answer: string };
+
+export type Photo = { hero: string; card: string; alt: string };
 
 export type Trip = {
   id: string;
   name: string;
-  url: string;
+  /** Destination (country) name, e.g. "Nepal" */
   country: string;
+  destinationSlug: string;
+  /** Region name, e.g. "Everest" */
   region: string;
+  regionSlug: string;
+  regionHref: string;
   durationDays: number;
   price: TripPrice;
   maxAltitude: { meters: number; feet: number; location: string };
@@ -48,6 +51,7 @@ export type Trip = {
   transport: string;
   dailyWalking: string | null;
   distance: string | null;
+  connectivity: string | null;
   overview: string;
   highlights: string[];
   itinerary: ItineraryDay[];
@@ -55,62 +59,49 @@ export type Trip = {
   excludes: string[];
   permits: string[];
   acclimatization: string;
-  connectivity: string | null;
   faqs: Faq[];
-  /** Internal notes about source inconsistencies. Never rendered. */
-  dataNotes?: string;
+  images: Photo;
+  /** Extra photos shown around the main one */
+  gallery: GalleryPhoto[];
 };
 
 export type Company = {
   name: string;
-  tagline: string;
+  tagline: string | null;
   location: string;
   phone: string | null;
   whatsapp: string | null;
   email: string | null;
-  affiliations: string[];
   tripadvisor: { rating: number; reviews: number };
-  payments: string[];
+  social: { facebook: string | null; x: string | null; instagram: string | null; youtube: string | null };
 };
 
-type TripsFile = {
-  company: Company;
-  bookingPolicy: string[];
+export type Region = {
+  name: string;
+  slug: string;
+  href: string;
+  destination: { name: string; slug: string; href: string };
+  headline: string | null;
+  description: string | null;
+  images: Photo & { feature: string; featureAlt: string };
   trips: Trip[];
 };
 
-// Assigning (not casting) makes TypeScript check the JSON against the types above.
-const data: TripsFile = raw;
-
-export type Region = { name: string; slug: string; trips: Trip[] };
-
-// ---------------------------------------------------------------------------
-// Accessors
-// ---------------------------------------------------------------------------
-
-export const company = data.company;
-export const bookingPolicy = data.bookingPolicy;
-
-/** Nepal only. Bhutan/Tibet entries in the JSON are deliberately ignored. */
-export const nepalTrips: Trip[] = data.trips.filter((t) => t.country === "Nepal");
-
-/** Regions grouped by each trip's `region` field, in order of first appearance. */
-export const regions: Region[] = nepalTrips.reduce<Region[]>((acc, trip) => {
-  const existing = acc.find((r) => r.name === trip.region);
-  if (existing) existing.trips.push(trip);
-  else acc.push({ name: trip.region, slug: slugify(trip.region), trips: [trip] });
-  return acc;
-}, []);
-
-export const getRegion = (slug: string) => regions.find((r) => r.slug === slug);
-
-export const getTrip = (id: string) => nepalTrips.find((t) => t.id === id);
+export type Destination = {
+  name: string;
+  slug: string;
+  href: string;
+  intro: string | null;
+  images: { hero: string; alt: string };
+  regions: Region[];
+  trips: Trip[];
+};
 
 /** Other trips in the same region first, topped up from other regions to reach `min`. */
-export function similarTrips(trip: Trip, min = 3): Trip[] {
-  const others = nepalTrips.filter((t) => t.id !== trip.id);
-  const sameRegion = others.filter((t) => t.region === trip.region);
-  const fill = others.filter((t) => t.region !== trip.region).slice(0, Math.max(0, min - sameRegion.length));
+export function similarTrips(trip: Trip, allTrips: Trip[], min = 3): Trip[] {
+  const others = allTrips.filter((t) => t.id !== trip.id);
+  const sameRegion = others.filter((t) => t.regionSlug === trip.regionSlug);
+  const fill = others.filter((t) => t.regionSlug !== trip.regionSlug).slice(0, Math.max(0, min - sameRegion.length));
   return [...sameRegion, ...fill];
 }
 
@@ -129,11 +120,11 @@ export function tripStats(trips: Trip[]) {
 
 export const daysRange = (min: number, max: number) => (min === max ? `${min} days` : `${min}–${max} days`);
 
-/** Group tiers that actually have a price (null tiers are hidden). */
+/** Group tiers that actually have a price (empty tiers are hidden). */
 export const pricedTiers = (trip: Trip) =>
   trip.price.groupTiers.filter((t): t is { pax: string; pricePerPerson: number } => t.pricePerPerson !== null);
 
-/** Itinerary points for the altitude chart (null altitudes skipped). */
+/** Itinerary points for the altitude chart (days without a number are skipped). */
 export const altitudePoints = (trip: Trip) =>
   trip.itinerary
     .filter((d): d is ItineraryDay & { altitudeMeters: number } => d.altitudeMeters !== null)
@@ -149,9 +140,10 @@ export function tripMetaDescription(trip: Trip) {
 /** The fields a trip card needs; keeps client payloads small. */
 export type TripSummary = Pick<Trip, "id" | "name" | "region" | "durationDays" | "difficulty" | "price"> & {
   maxAltitude: Pick<Trip["maxAltitude"], "meters">;
+  image: { card: string; alt: string };
 };
 
-export const toSummary = ({ id, name, region, durationDays, difficulty, price, maxAltitude }: Trip): TripSummary => ({
+export const toSummary = ({ id, name, region, durationDays, difficulty, price, maxAltitude, images }: Trip): TripSummary => ({
   id,
   name,
   region,
@@ -159,4 +151,5 @@ export const toSummary = ({ id, name, region, durationDays, difficulty, price, m
   difficulty,
   price,
   maxAltitude: { meters: maxAltitude.meters },
+  image: { card: images.card, alt: images.alt },
 });

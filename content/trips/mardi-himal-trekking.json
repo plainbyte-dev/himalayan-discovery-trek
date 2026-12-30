@@ -1,0 +1,225 @@
+{
+  "name": "Mardi Himal Trekking",
+  "status": "published",
+  "region": "annapurna",
+  "sortOrder": 80,
+  "durationDays": 13,
+  "difficulty": "Moderate",
+  "offerPrice": 900,
+  "regularPrice": 1005,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 1005
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 900
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 885
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 870
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 855
+    }
+  ],
+  "maxAltitudeMeters": 4250,
+  "maxAltitudeFeet": 13943,
+  "maxAltitudeLocation": "Mardi Himal Base Camp area",
+  "groupSize": "Min 2 (single supplement $100)",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star Kathmandu, 2-star Pokhara; teahouses on trek",
+  "meals": "Breakfast in Kathmandu & Pokhara; all meals on trek; farewell dinner",
+  "transport": "Tourist bus Kathmandu-Pokhara; private car sightseeing",
+  "dailyWalking": "5-7 hrs",
+  "connectivity": "Wi-Fi at many teahouses; mobile limited higher up; share itinerary with family.",
+  "overview": "Less-crowded Annapurna ridge trek to Mardi Himal Base Camp with close views of Machapuchare.",
+  "highlights": [
+    "Close views of Mardi Himal, Machapuchare, Hiunchuli",
+    "Quieter, less-crowded trail",
+    "Traditional villages",
+    "Forests and alpine meadows",
+    "Mardi Himal Base Camp",
+    "Short trek, big rewards"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Kathmandu",
+      "description": "Airport pickup, hotel, rest, traditional dinner.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Full-day Kathmandu Valley sightseeing",
+      "description": "Tour Swayambhunath, Durbar Square, Pashupatinath and Boudhanath.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Kathmandu to Pokhara",
+      "duration": "6-8 hrs drive",
+      "description": "Drive or short flight to Pokhara; relax by Phewa Lake.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Pokhara (Kande) to Pothana",
+      "duration": "3-4 hrs",
+      "description": "Drive to Kande, hike through forest and villages to Pothana with Annapurna views.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Pothana to Forest Camp",
+      "duration": "6-7 hrs",
+      "description": "Through rhododendron forest to Forest Camp.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Forest Camp to Low Camp",
+      "duration": "4-5 hrs",
+      "description": "Climb to Low Camp through changing vegetation.",
+      "photos": []
+    },
+    {
+      "day": 7,
+      "title": "Low Camp to High Camp",
+      "duration": "3-4 hrs",
+      "description": "Steeper trail to High Camp, with top views of Mardi Himal.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Explore High Camp / Mardi Base Camp",
+      "duration": "4-5 hrs round trip",
+      "description": "Round-trip hike to Mardi Himal Base Camp, back to High Camp.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "High Camp to Sidding",
+      "duration": "5-6 hrs",
+      "description": "Descend through forest and villages to Sidding.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Sidding to Pokhara",
+      "duration": "4-5 hrs",
+      "description": "Hike back to Pokhara and check in.",
+      "photos": []
+    },
+    {
+      "day": 11,
+      "title": "Sightseeing around Pokhara",
+      "description": "Visit World Peace Pagoda, Devi's Fall, Gupteshwor Cave; optional boat ride.",
+      "photos": []
+    },
+    {
+      "day": 12,
+      "title": "Pokhara to Kathmandu",
+      "duration": "6-8 hrs drive",
+      "description": "Drive back to Kathmandu; farewell dinner.",
+      "photos": []
+    },
+    {
+      "day": 13,
+      "title": "Final departure",
+      "description": "Breakfast, free time, airport transfer.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "3 nights 2-star Pokhara hotel",
+    "Kathmandu & Pokhara sightseeing",
+    "Tourist bus Kathmandu-Pokhara-Kathmandu",
+    "Farewell dinner"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "ACAP",
+    "TIMS card"
+  ],
+  "acclimatization": "Acclimatize before ~4,500 m base camp; rest when needed.",
+  "faqs": [
+    {
+      "question": "What is the Mardi Himal Trek?",
+      "answer": "A lesser-known Annapurna route to a base camp at ~4,500 m (14,763 ft), with quiet trails and forest."
+    },
+    {
+      "question": "When is the best time to trek to Mardi Himal?",
+      "answer": "Spring (Mar-May) and autumn (Sep-Nov)."
+    },
+    {
+      "question": "Do I need a permit for the Mardi Himal Trek?",
+      "answer": "Yes: ACAP and TIMS card, from Pokhara or Kathmandu."
+    },
+    {
+      "question": "What is the level of difficulty for the Mardi Himal Trek?",
+      "answer": "Moderate, with steep sections and a high point ~4,500 m."
+    },
+    {
+      "question": "What kind of accommodation is available along the trek?",
+      "answer": "Basic teahouses; more basic higher up."
+    },
+    {
+      "question": "Is it safe to trek to Mardi Himal?",
+      "answer": "Generally safe; acclimatize, rest when needed and consider a guide."
+    },
+    {
+      "question": "Can I trek solo, or should I hire a guide?",
+      "answer": "Possible solo; a guide is recommended if you lack altitude experience."
+    },
+    {
+      "question": "How fit do I need to be for the trek?",
+      "answer": "Moderate fitness; cardio, leg strength and hill practice beforehand."
+    },
+    {
+      "question": "What type of food can I expect during the trek?",
+      "answer": "Dal bhat, noodle soup, curries and some Western dishes; mention dietary needs in advance."
+    }
+  ],
+  "heroImage": "/images/trips/mardi-himal-trekking/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/mardi-himal-trekking/photo-slide-1.jpg",
+      "alt": "Machapuchare rising above a brown grassy ridge"
+    },
+    {
+      "image": "/images/trips/mardi-himal-trekking/photo-slide-2.jpg",
+      "alt": "Trekker on golden grass with snow peaks behind"
+    }
+  ],
+  "cardImage": "/images/trips/mardi-himal-trekking/cardImage.jpg",
+  "imageAlt": "The sharp fishtail summit of Machapuchare against a deep blue sky above grassy ridges",
+  "internalNotes": "Max altitude 4,250 m vs ~4,500 m in overview; permits ACAP vs 'national park'; price tier '2-5' overlaps '5-9'."
+}

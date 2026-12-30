@@ -1,8 +1,11 @@
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
+import { getSiteData } from "@/lib/content";
 
-export default function JourneyStory() {
+export default async function JourneyStory() {
+  const { journey } = (await getSiteData()).homepage;
+
   return (
     <section id="journey" className="overflow-hidden py-20 lg:py-28">
       <div className="container-page grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
@@ -31,19 +34,15 @@ export default function JourneyStory() {
 
           <Reveal delay={0.1} className="relative">
             <SectionHeading
-              eyebrow="The Journey"
-              title={
-                <>
-                  Every Trail
-                  <br />
-                  has a story.
-                </>
-              }
+              eyebrow={journey.eyebrow}
+              title={journey.title.split("\n").map((line, i) => (
+                <span key={i}>
+                  {i > 0 && <br />}
+                  {line}
+                </span>
+              ))}
             />
-            <p className="mt-6 max-w-md text-lg leading-relaxed text-slate">
-              From ancient villages to towering peaks, each journey in Nepal is more than a trip. It&apos;s a deeper
-              connection to nature, people and a way of life.
-            </p>
+            <p className="mt-6 max-w-md text-lg leading-relaxed text-slate">{journey.text}</p>
           </Reveal>
         </div>
       </div>

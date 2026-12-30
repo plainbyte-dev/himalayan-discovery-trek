@@ -1,4 +1,4 @@
-import { socialLinks, type SocialLink } from "@/data/site";
+import type { SocialLink } from "@/data/site";
 
 // lucide-react no longer ships brand logos, so these are small inline outline icons
 // drawn on the same 24px grid with the same stroke so they match the rest of the UI.
@@ -49,16 +49,17 @@ export function SocialIcon({ name, className = "h-4 w-4" }: { name: SocialLink["
 }
 
 type SocialIconsProps = {
+  links: SocialLink[];
   className?: string;
   /** Classes for each circular link */
   itemClassName?: string;
 };
 
 /** Vertical or horizontal list of circular social links (layout set via className). */
-export default function SocialIcons({ className = "flex flex-col gap-3", itemClassName = "" }: SocialIconsProps) {
+export default function SocialIcons({ links, className = "flex flex-col gap-3", itemClassName = "" }: SocialIconsProps) {
   return (
     <ul className={className}>
-      {socialLinks.map(({ name, href }) => (
+      {links.map(({ name, href }) => (
         <li key={name}>
           <a
             href={href}

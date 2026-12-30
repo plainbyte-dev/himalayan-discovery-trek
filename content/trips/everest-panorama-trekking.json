@@ -1,0 +1,221 @@
+{
+  "name": "Everest Panorama Trekking",
+  "status": "published",
+  "region": "everest",
+  "sortOrder": 30,
+  "durationDays": 10,
+  "difficulty": "Moderate",
+  "offerPrice": 800,
+  "regularPrice": 845,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 845
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 800
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 785
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 770
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 755
+    }
+  ],
+  "maxAltitudeMeters": 3932,
+  "maxAltitudeFeet": 12900,
+  "maxAltitudeLocation": "Tengboche area",
+  "groupSize": "1-16",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star hotel in Kathmandu (3 nights); teahouses on trek",
+  "meals": "All meals on trek; welcome & farewell dinners",
+  "transport": "Kathmandu-Lukla-Kathmandu flights; private vehicle",
+  "overview": "Short, moderate Khumbu trek to Namche and Tengboche with views of Everest, Lhotse and Nuptse.",
+  "highlights": [
+    "Mountain views from Tengboche Monastery",
+    "Sherpa hospitality and culture",
+    "Panoramas of Everest and the Khumbu",
+    "Namche Bazaar market town",
+    "Khunde and Khumjung villages; Sherpa Museum"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival at TIA, Kathmandu",
+      "description": "Airport pickup, Thamel hotel, welcome dinner with guide and group.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Full-day Kathmandu sightseeing",
+      "description": "Tour of Kathmandu's historic squares, hilltop stupas and Boudhanath.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Fly to Lukla, trek to Phakding",
+      "altitude": "2,652 m",
+      "altitudeMeters": 2652,
+      "duration": "~3 hrs",
+      "description": "~30-minute flight to Lukla, riverside walk to Phakding.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Trek to Namche Bazaar",
+      "altitude": "3,446 m",
+      "altitudeMeters": 3446,
+      "description": "Pine forest and suspension bridges up to Namche Bazaar.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Acclimatization day in Namche",
+      "altitude": "3,446 m",
+      "altitudeMeters": 3446,
+      "description": "Rest day; optional hike to a viewpoint hotel and nearby villages.",
+      "photos": [
+        {
+          "image": "/images/trips/everest-panorama-trekking/photo-slide-1.jpg",
+          "alt": "Trekker on the stone steps of the Hotel Everest View"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "Trek to Tengboche",
+      "altitude": "3,867 m",
+      "altitudeMeters": 3867,
+      "duration": "5-6 hrs",
+      "description": "Trek to Tengboche for views of Everest, Lhotse and Ama Dablam.",
+      "photos": []
+    },
+    {
+      "day": 7,
+      "title": "Trek down to Jorsalle",
+      "altitude": "2,850 m",
+      "altitudeMeters": 2850,
+      "duration": "~5 hrs",
+      "description": "Retrace the route down to Jorsalle.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Trek to Lukla",
+      "altitude": "2,810 m",
+      "altitudeMeters": 2810,
+      "description": "Walk back to Lukla; farewell dinner with the team.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Fly to Kathmandu",
+      "altitude": "1,300 m",
+      "altitudeMeters": 1300,
+      "description": "Flight to Kathmandu; free time and a celebration dinner.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Final departure",
+      "description": "Breakfast, then airport transfer.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "Full-day Kathmandu sightseeing",
+    "Kathmandu-Lukla-Kathmandu flights",
+    "Welcome & farewell dinner",
+    "Special gift"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "Sagarmatha National Park permit",
+    "TIMS card (may be required)"
+  ],
+  "acclimatization": "Max ~3,900 m; rest day in Namche; hydrate, go slowly, descend if symptoms.",
+  "faqs": [
+    {
+      "question": "What is the Everest Panorama Trek?",
+      "answer": "A popular Khumbu route with Everest views without a full high-altitude push; usually 7-10 days."
+    },
+    {
+      "question": "What is the best time to trek?",
+      "answer": "Spring (Mar-May) and autumn (Sep-Nov); winter brings snow and the Jun-Aug monsoon brings rain and cloud."
+    },
+    {
+      "question": "What level of fitness is required?",
+      "answer": "Moderate; several hours of walking daily on steep trails. Train with hiking, cardio and strength work."
+    },
+    {
+      "question": "How do I get to the starting point of the trek?",
+      "answer": "Short domestic flight Kathmandu-Lukla; allow spare days for weather delays."
+    },
+    {
+      "question": "What permits are needed?",
+      "answer": "Sagarmatha National Park permit, and possibly a TIMS card; the agency confirms and arranges."
+    },
+    {
+      "question": "What accommodations can I expect?",
+      "answer": "Basic teahouses, usually twin rooms, some with attached bathroom, shared dining rooms."
+    },
+    {
+      "question": "What about altitude sickness?",
+      "answer": "Gradual ascent helps; hydrate, go slowly, watch for headache, nausea or dizziness and descend if needed."
+    },
+    {
+      "question": "Do I need a guide or can I trek independently?",
+      "answer": "Possible alone, but a guide is strongly recommended for safety, navigation and permits."
+    },
+    {
+      "question": "What should I pack for the trek?",
+      "answer": "Sturdy boots, warm layers, sleeping bag, backpack, poles, first-aid kit, water purification, camera, toiletries."
+    }
+  ],
+  "heroImage": "/images/trips/everest-panorama-trekking/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/everest-panorama-trekking/photo-gallery-1.webp",
+      "alt": "Four people at a cafe table with Everest and Ama Dablam behind them"
+    },
+    {
+      "image": "/images/trips/everest-panorama-trekking/photo-slide-2.jpg",
+      "alt": "Prayer flags against the sun in a deep blue sky"
+    },
+    {
+      "image": "/images/trips/everest-panorama-trekking/photo-slide-1.jpg",
+      "alt": "Trekker on the stone steps of the Hotel Everest View"
+    }
+  ],
+  "cardImage": "/images/trips/everest-panorama-trekking/cardImage.jpg",
+  "imageAlt": "Stone terrace with wooden benches facing a row of snowy peaks, with Ama Dablam on the right",
+  "internalNotes": "Duration given as 7-10, 8-10 and 10 days; overview mentions Kala Patthar but itinerary doesn't include it."
+}

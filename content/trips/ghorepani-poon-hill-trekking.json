@@ -1,0 +1,247 @@
+{
+  "name": "Ghorepani Poon Hill Trekking",
+  "status": "published",
+  "region": "annapurna",
+  "sortOrder": 70,
+  "durationDays": 12,
+  "difficulty": "Moderate",
+  "offerPrice": 830,
+  "regularPrice": 930,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 930
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 830
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 810
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 795
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 780
+    }
+  ],
+  "maxAltitudeMeters": 3210,
+  "maxAltitudeFeet": 10531,
+  "maxAltitudeLocation": "Poon Hill",
+  "groupSize": "Min 2 (single supplement $100)",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star Kathmandu, 2/3-star Pokhara; teahouses on trek",
+  "meals": "Breakfast in Kathmandu & Pokhara; all meals on trek; farewell dinner",
+  "transport": "Tourist bus Kathmandu-Pokhara-Kathmandu; private vehicle",
+  "dailyWalking": "5-7 hrs",
+  "overview": "Short, family-friendly Annapurna trek to the Poon Hill sunrise viewpoint over Annapurna and Dhaulagiri.",
+  "highlights": [
+    "Poon Hill sunrise over Annapurna & Dhaulagiri",
+    "Gurung and Magar villages",
+    "Spring rhododendron forests",
+    "Easy terrain suited to beginners and families",
+    "Ghandruk village and museum",
+    "Pokhara sightseeing and Phewa Lake boat ride"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Kathmandu",
+      "altitude": "1,300 m",
+      "altitudeMeters": 1300,
+      "description": "Airport pickup, hotel, evening dinner and trek briefing.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Full-day sightseeing and trek preparation",
+      "description": "Tour Swayambhunath and Durbar Square; prepare for the trek.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Kathmandu to Pokhara by tourist bus",
+      "duration": "7-8 hrs",
+      "description": "Tourist bus (202 km) to Pokhara; free evening by the lake.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Pokhara to Tirkhedhunga",
+      "altitude": "1,577 m",
+      "altitudeMeters": 1577,
+      "duration": "1.5 hr drive + 3-4 hrs",
+      "description": "Drive to Nayapul, walk to Tirkhedhunga.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Tirkhedhunga to Ghorepani",
+      "altitude": "2,840 m",
+      "altitudeMeters": 2840,
+      "duration": "6-7 hrs",
+      "description": "Climb through rhododendron forest to Ghorepani.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Poon Hill sunrise, trek to Tadapani",
+      "altitude": "2,660 m",
+      "altitudeMeters": 2660,
+      "duration": "5-6 hrs",
+      "description": "Pre-dawn hike up Poon Hill for sunrise, breakfast, walk to Tadapani.",
+      "photos": [
+        {
+          "image": "/images/trips/ghorepani-poon-hill-trekking/photo-slide-4.jpg",
+          "alt": "Trekkers on Poon Hill watching sunrise light reach the Dhaulagiri range"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Tadapani to Ghandruk",
+      "altitude": "1,940 m",
+      "altitudeMeters": 1940,
+      "duration": "4-5 hrs",
+      "description": "Descend to Ghandruk, a Gurung village with a local museum.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Ghandruk to Deurali",
+      "altitude": "2,150 m",
+      "altitudeMeters": 2150,
+      "duration": "5-6 hrs",
+      "description": "Walk to the quieter settlement of Deurali.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Deurali to Pokhara",
+      "altitude": "850 m",
+      "altitudeMeters": 850,
+      "duration": "6-7 hrs",
+      "description": "Descend back to Pokhara.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Sightseeing in Pokhara Valley",
+      "description": "Pokhara sightseeing: Peace Pagoda, Devi's Fall, Gupteshwor Cave, optional Phewa boat ride.",
+      "photos": []
+    },
+    {
+      "day": 11,
+      "title": "Pokhara to Kathmandu",
+      "duration": "6-7 hrs",
+      "description": "Drive back to Kathmandu; farewell dinner.",
+      "photos": []
+    },
+    {
+      "day": 12,
+      "title": "Final departure",
+      "description": "Breakfast, free time, airport transfer.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "Pokhara hotel with breakfast",
+    "Farewell dinner",
+    "Tourist bus Kathmandu-Pokhara-Kathmandu"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "ACAP",
+    "TIMS card"
+  ],
+  "acclimatization": "Low altitude (max ~3,210 m); hydrate and watch for symptoms.",
+  "faqs": [
+    {
+      "question": "What is the Ghorepani Poon Hill Trek?",
+      "answer": "A short 4-5 day Annapurna trek known for sunrise over Annapurna and Dhaulagiri."
+    },
+    {
+      "question": "When is the best time to do it?",
+      "answer": "Spring (Mar-May) and autumn (Sep-Nov)."
+    },
+    {
+      "question": "Do I need a permit?",
+      "answer": "Yes, ACAP, from Pokhara or Kathmandu."
+    },
+    {
+      "question": "What is the difficulty level?",
+      "answer": "Easy to moderate, with some uphill sections, especially to Poon Hill."
+    },
+    {
+      "question": "What accommodation is available?",
+      "answer": "Teahouses with basic rooms, meals and often hot showers."
+    },
+    {
+      "question": "What should I pack?",
+      "answer": "Sleeping bag, layers, boots, waterproof jacket, poles, water bottle, sunscreen, first-aid kit."
+    },
+    {
+      "question": "Is it safe?",
+      "answer": "Generally safe on marked trails; stay hydrated and acclimatize; a guide helps."
+    },
+    {
+      "question": "Can I trek solo or do I need a guide?",
+      "answer": "Solo is possible; a guide is recommended for beginners."
+    },
+    {
+      "question": "How fit do I need to be?",
+      "answer": "Moderate fitness for several hours of walking a day; cardio training helps."
+    },
+    {
+      "question": "What food is available?",
+      "answer": "Dal bhat, curries, noodles and snacks; tell your guide about dietary needs."
+    }
+  ],
+  "heroImage": "/images/trips/ghorepani-poon-hill-trekking/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/ghorepani-poon-hill-trekking/photo-slide-4.jpg",
+      "alt": "Trekkers on Poon Hill watching sunrise light reach the Dhaulagiri range"
+    },
+    {
+      "image": "/images/trips/ghorepani-poon-hill-trekking/photo-gallery-2.webp",
+      "alt": "Smiling couple in front of a snowy mountain"
+    },
+    {
+      "image": "/images/trips/ghorepani-poon-hill-trekking/photo-slide-1.jpg",
+      "alt": "Village below a snow peak in evening light"
+    },
+    {
+      "image": "/images/trips/ghorepani-poon-hill-trekking/photo-slide-3.jpg",
+      "alt": "Woman working at a spinning wheel, in black and white"
+    }
+  ],
+  "cardImage": "/images/trips/ghorepani-poon-hill-trekking/cardImage.jpg",
+  "imageAlt": "Snowy Himalayan range in early light, seen over prayer flags and golden grass",
+  "internalNotes": "Max altitude 3,120 m in specs vs Poon Hill 3,210 m; Pokhara hotel 3-star vs 2-star."
+}

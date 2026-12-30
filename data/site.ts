@@ -1,4 +1,4 @@
-import { ALL_TREKS_PATH, NEPAL_PATH } from "@/lib/format";
+import { allTreksPath, whatsappHref } from "@/lib/format";
 
 export const siteUrl = "https://himalayandiscoverytrek.com";
 
@@ -26,23 +26,36 @@ export type Affiliation = {
   logo?: string;
 };
 
-// Root-relative so they also work from the trip pages
-export const navLinks: NavLink[] = [
-  { label: "Destinations", href: NEPAL_PATH },
-  { label: "Treks", href: ALL_TREKS_PATH },
-  { label: "Stories", href: "/#journey" },
-  // Blog link hidden while the blog section on the homepage is commented out
-  // { label: "Blog", href: "/#stories" },
-];
+/**
+ * Main menu, root-relative so it works from every page. "Destinations" goes straight to the
+ * destination page while there is only one, or to the /destinations index once there are several.
+ */
+export function buildNavLinks(destinations: { slug: string; href: string }[]): NavLink[] {
+  const [first] = destinations;
+  const single = destinations.length === 1;
+  return [
+    { label: "Destinations", href: single ? first.href : "/destinations" },
+    ...(first ? [{ label: "Treks", href: single ? allTreksPath(first.slug) : "/destinations" }] : []),
+    { label: "Stories", href: "/#journey" },
+    // Blog link hidden while the blog section on the homepage is commented out
+    // { label: "Blog", href: "/#stories" },
+  ];
+}
 
-// TODO: replace with the company's real profiles
-export const socialLinks: SocialLink[] = [
-  { name: "Facebook", href: "https://www.facebook.com/" },
-  { name: "X", href: "https://x.com/" },
-  { name: "Instagram", href: "https://www.instagram.com/" },
-  { name: "WhatsApp", href: "https://wa.me/" },
-  { name: "YouTube", href: "https://www.youtube.com/" },
-];
+/** Social profiles from Company info (empty fields are hidden); WhatsApp uses the company number. */
+export function buildSocialLinks(company: {
+  whatsapp: string | null;
+  social: { facebook: string | null; x: string | null; instagram: string | null; youtube: string | null };
+}): SocialLink[] {
+  const links: (SocialLink | null)[] = [
+    company.social.facebook ? { name: "Facebook", href: company.social.facebook } : null,
+    company.social.x ? { name: "X", href: company.social.x } : null,
+    company.social.instagram ? { name: "Instagram", href: company.social.instagram } : null,
+    company.whatsapp ? { name: "WhatsApp", href: whatsappHref(company.whatsapp) } : null,
+    company.social.youtube ? { name: "YouTube", href: company.social.youtube } : null,
+  ];
+  return links.filter((l): l is SocialLink => l !== null);
+}
 
 export const affiliations: Affiliation[] = [
   {

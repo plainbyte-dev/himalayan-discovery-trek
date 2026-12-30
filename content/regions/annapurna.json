@@ -1,0 +1,12 @@
+{
+  "name": "Annapurna",
+  "destination": "nepal",
+  "sortOrder": 20,
+  "headline": "Where the Mountains Touch the Sky",
+  "description": "Discover the breathtaking beauty of the Annapurna Himalayas, where towering snow-capped peaks, peaceful mountain villages, and winding trails create an unforgettable experience. Experience the magic of Nepal, one step at a time.",
+  "heroImage": "/images/regions/annapurna/heroImage.jpg",
+  "cardImage": "/images/regions/annapurna/cardImage.jpg",
+  "imageAlt": "Golden grass slopes leading up to snowy peaks in the Annapurna Sanctuary",
+  "featureImage": "/images/regions/annapurna/featureImage.jpg",
+  "featureImageAlt": "Trekker with poles standing before the vast snow-covered south face of Annapurna"
+}

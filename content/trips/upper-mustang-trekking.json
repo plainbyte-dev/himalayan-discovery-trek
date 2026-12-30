@@ -1,0 +1,285 @@
+{
+  "name": "Upper Mustang Trekking",
+  "status": "published",
+  "region": "mustang",
+  "sortOrder": 110,
+  "durationDays": 18,
+  "difficulty": "Moderate",
+  "offerPrice": 2170,
+  "regularPrice": 2300,
+  "groupTiers": [
+    {
+      "pax": "1",
+      "pricePerPerson": 2300
+    },
+    {
+      "pax": "2-4",
+      "pricePerPerson": 2170
+    },
+    {
+      "pax": "5-9",
+      "pricePerPerson": 2155
+    },
+    {
+      "pax": "10-15",
+      "pricePerPerson": 2140
+    },
+    {
+      "pax": "16-20",
+      "pricePerPerson": 2125
+    }
+  ],
+  "maxAltitudeMeters": 4070,
+  "maxAltitudeFeet": 13353,
+  "maxAltitudeLocation": "Upper Mustang high point",
+  "groupSize": "1-16",
+  "bestSeason": [
+    "Mar-May",
+    "Sep-Nov"
+  ],
+  "startPoint": "Kathmandu",
+  "endPoint": "Kathmandu",
+  "accommodation": "3-star Kathmandu, 2/3-star Pokhara; teahouses on trek",
+  "meals": "Breakfast in Kathmandu & Pokhara; all meals on trek; welcome/farewell dinner",
+  "transport": "Pokhara-Jomsom flights; private vehicle",
+  "connectivity": "Wi-Fi at some lodges; SIM works in parts; remote sections offline.",
+  "overview": "Restricted-area trek into the former Kingdom of Lo and its walled capital Lo Manthang.",
+  "highlights": [
+    "Walled city of Lo Manthang",
+    "Ghar Gompa, one of the oldest monasteries",
+    "Red cliffs of Dhakmar",
+    "Medieval Kagbeni",
+    "Muktinath temple",
+    "Canyons and cliffs; possible Tiji Festival"
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrival in Kathmandu",
+      "altitude": "1,300 m",
+      "altitudeMeters": 1300,
+      "description": "Airport pickup to hotel; welcome dinner with guide and group.",
+      "photos": []
+    },
+    {
+      "day": 2,
+      "title": "Kathmandu sightseeing and trek preparation",
+      "description": "Tour Durbar Square, Pashupatinath and Boudhanath; briefing and gear check.",
+      "photos": []
+    },
+    {
+      "day": 3,
+      "title": "Drive to Pokhara",
+      "duration": "6-7 hrs",
+      "description": "Bus to Pokhara past valleys, terraces and the Trishuli River.",
+      "photos": []
+    },
+    {
+      "day": 4,
+      "title": "Fly to Jomsom, trek to Kagbeni",
+      "altitude": "2,780 m",
+      "altitudeMeters": 2780,
+      "duration": "30 min flight + 3 hrs",
+      "description": "Flight to Jomsom, then walk to Kagbeni.",
+      "photos": []
+    },
+    {
+      "day": 5,
+      "title": "Trek to Chhuksang",
+      "altitude": "2,920 m",
+      "altitudeMeters": 2920,
+      "duration": "5-6 hrs",
+      "description": "Via Ekle Bhatti to Chhuksang.",
+      "photos": []
+    },
+    {
+      "day": 6,
+      "title": "Trek to Samar",
+      "altitude": "3,290 m",
+      "altitudeMeters": 3290,
+      "duration": "4-5 hrs",
+      "description": "Through desert terrain and canyons to Samar.",
+      "photos": []
+    },
+    {
+      "day": 7,
+      "title": "Trek to Geling",
+      "altitude": "3,440 m",
+      "altitudeMeters": 3440,
+      "duration": "5-6 hrs",
+      "description": "Past prayer flags and chortens to Geling.",
+      "photos": []
+    },
+    {
+      "day": 8,
+      "title": "Trek to Ghami",
+      "altitude": "3,460 m",
+      "altitudeMeters": 3460,
+      "duration": "5-6 hrs",
+      "description": "Through fields and villages to Ghami; visit its monastery.",
+      "photos": []
+    },
+    {
+      "day": 9,
+      "title": "Trek to Charang",
+      "altitude": "3,490 m",
+      "altitudeMeters": 3490,
+      "duration": "3-4 hrs",
+      "description": "Walk to Charang; explore its monastery and old fort.",
+      "photos": []
+    },
+    {
+      "day": 10,
+      "title": "Trek to Lo Manthang",
+      "altitude": "3,730 m",
+      "altitudeMeters": 3730,
+      "duration": "2-3 hrs",
+      "description": "Short walk to Lo Manthang; visit monasteries and the royal palace.",
+      "photos": []
+    },
+    {
+      "day": 11,
+      "title": "Explore Lo Manthang (optional Chhoser)",
+      "description": "Explore Lo Manthang and nearby villages such as Chhoser.",
+      "photos": []
+    },
+    {
+      "day": 12,
+      "title": "Lo Gekar, back to Ghami",
+      "altitude": "3,460 m",
+      "altitudeMeters": 3460,
+      "duration": "~6 hrs",
+      "description": "Visit Lo Gekar Monastery, walk back to Ghami.",
+      "photos": []
+    },
+    {
+      "day": 13,
+      "title": "Trek to Chaile",
+      "duration": "~7 hrs",
+      "description": "Long walk down through villages to Chaile.",
+      "photos": []
+    },
+    {
+      "day": 14,
+      "title": "Trek to Muktinath (or Kagbeni)",
+      "altitude": "3,900 m",
+      "altitudeMeters": 3900,
+      "duration": "~6 hrs",
+      "description": "Trek to Muktinath for temples and Dhaulagiri views (or to Kagbeni).",
+      "photos": []
+    },
+    {
+      "day": 15,
+      "title": "Trek to Jomsom",
+      "altitude": "2,710 m",
+      "altitudeMeters": 2710,
+      "duration": "3-5 hrs",
+      "description": "Follow the Kali Gandaki to Jomsom.",
+      "photos": []
+    },
+    {
+      "day": 16,
+      "title": "Fly Jomsom to Pokhara",
+      "duration": "~25 min flight",
+      "description": "Flight to Pokhara; free day, optional Phewa Lake boat ride.",
+      "photos": []
+    },
+    {
+      "day": 17,
+      "title": "Pokhara to Kathmandu",
+      "description": "Return to Kathmandu by flight or drive; free time.",
+      "photos": []
+    },
+    {
+      "day": 18,
+      "title": "Departure",
+      "description": "Breakfast, transfer to Tribhuvan International Airport.",
+      "photos": []
+    }
+  ],
+  "includes": [
+    "Airport pickup & drop by private vehicle",
+    "3 nights 3-star Kathmandu hotel with breakfast",
+    "Teahouse accommodation on trek",
+    "All meals during trek (with tea/coffee)",
+    "English-speaking licensed trek leader & porter",
+    "Staff salary, insurance & accommodation",
+    "Down jacket & sleeping bag (returnable)",
+    "Permits, TIMS card & paperwork",
+    "Medical kit carried by trek leader",
+    "Government & local taxes",
+    "2 nights Pokhara hotel",
+    "Pokhara-Jomsom flights",
+    "Special Upper Mustang permit",
+    "Welcome/farewell dinner"
+  ],
+  "excludes": [
+    "Lunch & dinner in Kathmandu",
+    "Nepal visa fee & international flights",
+    "Insurance of any kind (travel, evacuation, medical)",
+    "Personal expenses (drinks, laundry, phone, hot showers, tips)",
+    "Costs from delays, weather, road blocks, strikes etc."
+  ],
+  "permits": [
+    "Special Upper Mustang restricted-area permit",
+    "ACAP/trekking permit",
+    "TIMS card"
+  ],
+  "acclimatization": "Acclimatization and hydration advised; rest day in Lo Manthang (Day 11).",
+  "faqs": [
+    {
+      "question": "What is the Upper Mustang Trek?",
+      "answer": "A remote route in Mustang District north of the Annapurnas, known for arid landscapes and Tibetan culture."
+    },
+    {
+      "question": "What is the best time to trek in Upper Mustang?",
+      "answer": "Spring and autumn; winter is very cold and monsoon risks landslides."
+    },
+    {
+      "question": "What is the difficulty level of the trek?",
+      "answer": "Moderate to challenging with rocky trails; page cites a high point of ~4,200 m."
+    },
+    {
+      "question": "What permits do I need for the Upper Mustang Trek?",
+      "answer": "Special (costlier) Upper Mustang permit plus TIMS card, arranged in advance via an agency."
+    },
+    {
+      "question": "What should I pack for the trek?",
+      "answer": "Warm clothes, sleeping bag, boots, waterproof jacket, sun protection, first-aid kit, refillable bottle."
+    },
+    {
+      "question": "Are there accommodations available along the trek?",
+      "answer": "Basic, limited teahouses; book early in peak season."
+    },
+    {
+      "question": "What kind of food can I expect on the trek?",
+      "answer": "Tibetan and Nepali food such as momo, thukpa and dal bhat; limited Western options."
+    },
+    {
+      "question": "Is it necessary to hire a guide for the trek?",
+      "answer": "Not mandatory but strongly recommended; porters available."
+    },
+    {
+      "question": "What are the key highlights of the Upper Mustang Trek?",
+      "answer": "Walled Lo Manthang, rock formations, caves, monasteries, Dhaulagiri and Annapurna views."
+    }
+  ],
+  "heroImage": "/images/trips/upper-mustang-trekking/heroImage.jpg",
+  "gallery": [
+    {
+      "image": "/images/trips/upper-mustang-trekking/photo-slide-2.jpg",
+      "alt": "Red and white chortens on a dry plain under a blue sky"
+    },
+    {
+      "image": "/images/trips/upper-mustang-trekking/photo-slide-1.jpg",
+      "alt": "Wooden bridge over a river in a steep valley"
+    },
+    {
+      "image": "/images/trips/upper-mustang-trekking/photo-slide-3.jpg",
+      "alt": "Mantra painted in bright colours on a large stone"
+    }
+  ],
+  "cardImage": "/images/trips/upper-mustang-trekking/cardImage.jpg",
+  "imageAlt": "Village and hilltop monastery among green trees in a dry brown valley below snowy peaks",
+  "internalNotes": "Max altitude 4,000/4,070/4,200 m; FAQ mentions Thorong La (not on route); includes mention 'Pokhara-Lukla' flights."
+}

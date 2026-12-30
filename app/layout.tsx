@@ -2,7 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Caveat_Brush, Gochi_Hand, Poppins } from "next/font/google";
 import EnquiryProvider from "@/components/enquiry/EnquiryProvider";
 import { siteUrl } from "@/data/site";
-import { company, nepalTrips, pricedTiers } from "@/lib/trips";
+import { getSiteData } from "@/lib/content";
+import { pricedTiers } from "@/lib/trips";
 import "./globals.css";
 
 // Body + UI text
@@ -60,15 +61,16 @@ export const metadata: Metadata = {
   },
 };
 
-// Only names/ids and tier labels go to the client, not the full trip data
-const enquiryTrips = nepalTrips.map(({ id, name }) => ({ id, name }));
-const groupSizes = Array.from(new Set(nepalTrips.flatMap((t) => pricedTiers(t).map((tier) => tier.pax))));
-
 export const viewport: Viewport = {
   themeColor: "#0E2A47",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  const { trips, company } = await getSiteData();
+  // Only names/ids and tier labels go to the client, not the full trip data
+  const enquiryTrips = trips.map(({ id, name }) => ({ id, name }));
+  const groupSizes = Array.from(new Set(trips.flatMap((t) => pricedTiers(t).map((tier) => tier.pax))));
+
   return (
     <html lang="en" className={`${poppins.variable} ${caveatBrush.variable} ${gochiHand.variable}`}>
       <body>

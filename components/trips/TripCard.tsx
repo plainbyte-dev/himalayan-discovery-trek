@@ -1,7 +1,6 @@
 import { Clock, Footprints, Mountain } from "lucide-react";
 import ImageCard from "@/components/ImageCard";
 import { formatNumber, formatPrice, tripPath } from "@/lib/format";
-import { tripImages } from "@/lib/images";
 import type { TripSummary } from "@/lib/trips";
 
 /** "Save $X" offer pill. flag-red is reserved for offers and savings. */
@@ -26,7 +25,7 @@ export default function TripCard({
   sizes = "(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw",
   aspect,
 }: TripCardProps) {
-  const images = tripImages(trip.id);
+  const images = trip.image;
   const { offerPerPerson, regularPerPerson, saving } = trip.price;
 
   return (

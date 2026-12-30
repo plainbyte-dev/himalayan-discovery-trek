@@ -2,14 +2,17 @@ import Image from "next/image";
 import Logo from "@/components/Logo";
 import Reveal from "@/components/Reveal";
 import { SocialIcon } from "@/components/SocialIcons";
-import { contactDetails, tripadvisor } from "@/data/contact";
-import { socialLinks } from "@/data/site";
+import { contactDetails } from "@/data/contact";
+import { buildSocialLinks, tripadvisorHref } from "@/data/site";
+import { getSiteData } from "@/lib/content";
 import { TripadvisorLogo } from "@/components/TripadvisorReviews";
 
-// Social profiles shown in the footer's "Follow Us" column
-const footerSocials = socialLinks.filter(({ name }) => name !== "YouTube");
+export default async function Footer() {
+  const { company } = await getSiteData();
+  // Social profiles shown in the footer's "Follow Us" column
+  const footerSocials = buildSocialLinks(company).filter(({ name }) => name !== "YouTube");
+  const contacts = contactDetails(company);
 
-export default function Footer() {
   return (
     <footer className="relative overflow-hidden">
       {/* Continues the affiliations band, then reaches the sky colour well before the illustration starts, so they blend seamlessly */}
@@ -35,7 +38,7 @@ export default function Footer() {
               {/* Logo only, straight on the footer background (no card). The rating isn't shown here:
                   Tripadvisor only allows its rating bubbles on a white background. */}
               <a
-                href={tripadvisor.href}
+                href={tripadvisorHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Himalayan Discovery Trek on Tripadvisor"
@@ -67,7 +70,7 @@ export default function Footer() {
               <div>
                 <p className="text-sm font-medium text-ink">Get in Touch</p>
                 <ul className="mt-3 space-y-3 text-xs text-ink">
-                  {contactDetails.map(({ label, href }, i) => (
+                  {contacts.map(({ label, href }, i) => (
                     <li key={i} className="flex h-6 items-center">
                       {href ? (
                         <a href={href} className="rounded hover:text-navy">
