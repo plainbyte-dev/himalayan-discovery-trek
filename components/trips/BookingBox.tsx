@@ -69,7 +69,7 @@ export default function BookingBox({
 
   return (
     <>
-      <section aria-label="Book this trek" className="rounded-3xl bg-white p-6 shadow-xl shadow-navy/10 sm:p-7">
+      <section aria-label="Book this trek" className="rounded-3xl border border-line bg-white p-6 shadow-xl shadow-navy/10 sm:p-7">
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="text-2xl font-bold text-navy">{durationDays} days</p>
